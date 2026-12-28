@@ -25,153 +25,190 @@
  "units": [
   [
    "mortarion",
-   "Mortarion"
+   "Mortarion",
+   "rt5-dgu"
   ],
   [
    "lord",
-   "Lord of Contagion"
+   "Lord of Contagion",
+   "rt5-dgu"
   ],
   [
    "sorcerer",
-   "Malignant Plaguecaster"
+   "Malignant Plaguecaster",
+   "rt5-dgu"
   ],
   [
    "herald",
-   "Herald of Nurgle"
+   "Herald of Nurgle",
+   "rt5-dgu"
   ],
   [
    "champion",
-   "Plague Champion"
+   "Plague Champion",
+   "rt5-dgu"
   ],
   [
    "poxwalker",
-   "Poxwalkers"
+   "Poxwalkers",
+   "rt5-dgu"
   ],
   [
    "plague_marine",
-   "Plague Marines"
+   "Plague Marines",
+   "rt5-dgu"
   ],
   [
    "plague_flamer",
-   "Plague Marines"
+   "Plague Spewers",
+   "sf5-dgu"
   ],
   [
    "plague_cleaver",
-   "Plague Cleavers"
+   "Plague Cleavers",
+   "rt5-dgu"
   ],
   [
    "plague_melta",
-   "Melta Plague Marines"
+   "Melta Plague Marines",
+   "rt5-dgu"
   ],
   [
    "blight_launcher",
-   "Blight Launchers"
+   "Blight Launchers",
+   "rt5-dgu"
   ],
   [
    "plague_champion",
-   "Plague champion"
+   "Plague champion",
+   "rt5-dgu"
   ],
   [
    "raptor",
-   "Rot Raptors"
+   "Rot Raptors",
+   "rt5-dgu"
   ],
   [
    "raptor_champion",
-   "Raptor champion"
+   "Raptor champion",
+   "sf5-dgu"
   ],
   [
    "terminator",
-   "Blightlord Terminators"
+   "Blightlord Terminators",
+   "sf5-dgu"
   ],
   [
    "plaguebearer",
-   "Plaguebearers"
+   "Plaguebearers",
+   "sf5-dgu"
   ],
   [
    "drone",
-   "Blight Drones"
+   "Blight Drones",
+   "rt5-dgu"
   ],
   [
    "plague_hulk",
-   "Plague Hulk"
+   "Plague Hulk",
+   "rt5-dgu"
   ],
   [
    "dreadnought",
-   "Plague Dreadnought"
+   "Plague Dreadnought",
+   "rt5-dgu"
   ],
   [
    "predator",
-   "Chaos Predator"
+   "Chaos Predator",
+   "rt5-dgu"
   ],
   [
    "vindicator",
-   "Chaos Vindicator"
+   "Chaos Vindicator",
+   "sf5-dgu"
   ],
   [
    "land_raider",
-   "Chaos Land Raider"
+   "Chaos Land Raider",
+   "rt5-dgu"
   ]
  ],
  "buildings": [
   [
    "bld_hq",
-   "Desecrated Stronghold"
+   "Desecrated Stronghold",
+   "bl5-dgu"
   ],
   [
    "bld_temple",
-   "Chaos Temple"
+   "Chaos Temple",
+   "bl5-dgu"
   ],
   [
    "bld_machine_pit",
-   "Machine Pit"
+   "Machine Pit",
+   "bl5-dgu"
   ],
   [
    "bld_daemon_pit",
-   "Daemon Pit"
+   "Daemon Pit",
+   "bl5-dgu"
   ],
   [
    "bld_circle",
-   "Sacrificial Circle"
+   "Sacrificial Circle",
+   "bl5-dgu"
   ],
   [
    "bld_warpgate",
-   "Warp Gate"
+   "Warp Gate",
+   "bl5-dgu"
   ],
   [
    "bld_listening_post",
-   "Listening Post"
+   "Listening Post",
+   "bl5-dgu"
   ],
   [
    "bld_listening_post_2",
-   "Listening Post"
+   "Listening Post (upgraded)",
+   "bl5-dgu"
   ],
   [
    "bld_listening_post_3",
-   "Listening Post"
+   "Listening Post (fully upgraded)",
+   "bl5-dgu"
   ],
   [
    "bld_generator",
-   "Plasma Generator"
+   "Plasma Generator",
+   "bl5-dgu"
   ],
   [
    "bld_power_node",
-   "Power Node"
+   "Power Node",
+   "bl5-dgu"
   ],
   [
    "bld_turret",
-   "Heavy Bolter Turret"
+   "Heavy Bolter Turret",
+   "bl5-dgu"
   ],
   [
    "bld_turret_missile",
-   "Heavy Bolter Turret"
+   "Missile Turret",
+   "bl5-dgu"
   ],
   [
    "bld_tower",
-   "Hellfire Tower"
+   "Hellfire Tower",
+   "bl5-dgu"
   ],
   [
    "bld_dreadclaw",
-   "Dreadclaw"
+   "Dreadclaw",
+   "bl5-dgu"
   ]
  ]
 }
