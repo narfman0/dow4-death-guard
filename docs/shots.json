@@ -26,112 +26,112 @@
   [
    "mortarion",
    "Mortarion",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "lord",
    "Lord of Contagion",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "sorcerer",
    "Malignant Plaguecaster",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "herald",
    "Herald of Nurgle",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "champion",
    "Plague Champion",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "poxwalker",
    "Poxwalkers",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "plague_marine",
    "Plague Marines",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "plague_flamer",
    "Plague Spewers",
-   "sf5-dgu"
+   "rt6-dgu"
   ],
   [
    "plague_cleaver",
    "Plague Cleavers",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "plague_melta",
    "Melta Plague Marines",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "blight_launcher",
    "Blight Launchers",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "plague_champion",
    "Plague champion",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "raptor",
    "Rot Raptors",
-   "rt5-dgu"
+   "rt6-dgu"
   ],
   [
    "raptor_champion",
    "Raptor champion",
-   "sf5-dgu"
+   "un5-dgu"
   ],
   [
    "terminator",
    "Blightlord Terminators",
-   "sf5-dgu"
+   "un5-dgu"
   ],
   [
    "plaguebearer",
    "Plaguebearers",
-   "sf5-dgu"
+   "un5-dgu"
   ],
   [
    "drone",
    "Blight Drones",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "plague_hulk",
    "Plague Hulk",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "dreadnought",
    "Plague Dreadnought",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "predator",
    "Chaos Predator",
-   "rt5-dgu"
+   "un5-dgu"
   ],
   [
    "vindicator",
    "Chaos Vindicator",
-   "sf5-dgu"
+   "un5-dgu"
   ],
   [
    "land_raider",
    "Chaos Land Raider",
-   "rt5-dgu"
+   "un5-dgu"
   ]
  ],
  "buildings": [
