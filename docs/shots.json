@@ -1,0 +1,177 @@
+{
+ "pack": "dgu",
+ "run": "sf5-dgu",
+ "base": {
+  "run": "bs4-dgu",
+  "shot": "base_02",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ]
+ },
+ "match": {
+  "run": "bs4-dgu",
+  "shot": "base_19",
+  "crop": [
+   330,
+   60,
+   1365,
+   780
+  ],
+  "staged": true
+ },
+ "units": [
+  [
+   "mortarion",
+   "Mortarion"
+  ],
+  [
+   "lord",
+   "Lord of Contagion"
+  ],
+  [
+   "sorcerer",
+   "Malignant Plaguecaster"
+  ],
+  [
+   "herald",
+   "Herald of Nurgle"
+  ],
+  [
+   "champion",
+   "Plague Champion"
+  ],
+  [
+   "poxwalker",
+   "Poxwalkers"
+  ],
+  [
+   "plague_marine",
+   "Plague Marines"
+  ],
+  [
+   "plague_flamer",
+   "Plague Marines"
+  ],
+  [
+   "plague_cleaver",
+   "Plague Cleavers"
+  ],
+  [
+   "plague_melta",
+   "Melta Plague Marines"
+  ],
+  [
+   "blight_launcher",
+   "Blight Launchers"
+  ],
+  [
+   "plague_champion",
+   "Plague champion"
+  ],
+  [
+   "raptor",
+   "Rot Raptors"
+  ],
+  [
+   "raptor_champion",
+   "Raptor champion"
+  ],
+  [
+   "terminator",
+   "Blightlord Terminators"
+  ],
+  [
+   "plaguebearer",
+   "Plaguebearers"
+  ],
+  [
+   "drone",
+   "Blight Drones"
+  ],
+  [
+   "plague_hulk",
+   "Plague Hulk"
+  ],
+  [
+   "dreadnought",
+   "Plague Dreadnought"
+  ],
+  [
+   "predator",
+   "Chaos Predator"
+  ],
+  [
+   "vindicator",
+   "Chaos Vindicator"
+  ],
+  [
+   "land_raider",
+   "Chaos Land Raider"
+  ]
+ ],
+ "buildings": [
+  [
+   "bld_hq",
+   "Desecrated Stronghold"
+  ],
+  [
+   "bld_temple",
+   "Chaos Temple"
+  ],
+  [
+   "bld_machine_pit",
+   "Machine Pit"
+  ],
+  [
+   "bld_daemon_pit",
+   "Daemon Pit"
+  ],
+  [
+   "bld_circle",
+   "Sacrificial Circle"
+  ],
+  [
+   "bld_warpgate",
+   "Warp Gate"
+  ],
+  [
+   "bld_listening_post",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_2",
+   "Listening Post"
+  ],
+  [
+   "bld_listening_post_3",
+   "Listening Post"
+  ],
+  [
+   "bld_generator",
+   "Plasma Generator"
+  ],
+  [
+   "bld_power_node",
+   "Power Node"
+  ],
+  [
+   "bld_turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_turret_missile",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "bld_tower",
+   "Hellfire Tower"
+  ],
+  [
+   "bld_dreadclaw",
+   "Dreadclaw"
+  ]
+ ]
+}

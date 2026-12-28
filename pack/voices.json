@@ -1,0 +1,88 @@
+{
+ "ids": {
+  "_infiltrat": [
+   "cultist"
+  ],
+  "_intercessor": [
+   "plague_marines"
+  ],
+  "_eradic": [
+   "plague_marines"
+  ],
+  "_infernus": [
+   "plague_marines"
+  ],
+  "_asintercessor": [
+   "plague_marines"
+  ],
+  "_asintjumppack": [
+   "raptor"
+  ],
+  "_bladeguard": [
+   "daemons/plague_bearer"
+  ],
+  "_eliminator": [
+   "plague_marines"
+  ],
+  "_terminator": [
+   "terminators"
+  ],
+  "_outrider": [
+   "daemons/blight_drone"
+  ],
+  "_dreadnoughtrdm": [
+   "dreadnought"
+  ],
+  "_invictor": [
+   "dreadnought"
+  ],
+  "_gladiator": [
+   "chaos_landraider"
+  ],
+  "_repulsorexec": [
+   "chaos_landraider"
+  ],
+  "_primarch": [
+   "daemons/daemon_prince_greater"
+  ],
+  "_termcptuniq": [
+   "lord_terminator"
+  ],
+  "_chflibruniq": [
+   "sorcerer_lord",
+   "sorceror_lord"
+  ],
+  "_chaplainuniq": [
+   "aspiring_sorcerer"
+  ],
+  "_phoboscptuniq": [
+   "lord_khorne"
+  ],
+  "_asint_jumppack": [
+   "raptor"
+  ],
+  "unit_dgu_mortarion": [
+   "daemons/daemon_prince_greater"
+  ],
+  "unit_dgu_lord": [
+   "lord_nurgle"
+  ],
+  "unit_dgu_sorcerer": [
+   "sorcerer_lord",
+   "sorceror_lord"
+  ],
+  "unit_dgu_herald": [
+   "daemons/nurgle_herald"
+  ],
+  "unit_dgu_champion": [
+   "plague_marines_champion"
+  ]
+ },
+ "default": [
+  "aspiring"
+ ],
+ "buildings": {
+  "voice": "buildings",
+  "events": []
+ }
+}

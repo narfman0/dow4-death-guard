@@ -1,0 +1,327 @@
+{
+ "names": {
+  "unit_dgu_mortarion_name": "Mortarion",
+  "unit_dgu_lord_name": "Lord of Contagion",
+  "unit_dgu_sorcerer_name": "Malignant Plaguecaster",
+  "unit_dgu_herald_name": "Herald of Nurgle",
+  "unit_dgu_champion_name": "Plague Champion"
+ },
+ "prefixes": {
+  "unit_dgu_infiltrat": "Poxwalkers",
+  "unit_dgu_intercessor": "Plague Marines",
+  "unit_dgu_infernus": "Plague Spewers",
+  "unit_dgu_asintercessor": "Plague Cleavers",
+  "unit_dgu_asintjumppack": "Rot Raptors",
+  "unit_dgu_bladeguard": "Plaguebearers",
+  "unit_dgu_eliminator": "Blight Launchers",
+  "unit_dgu_eradic": "Melta Plague Marines",
+  "unit_dgu_terminator": "Blightlord Terminators",
+  "unit_dgu_outrider": "Blight Drones",
+  "unit_dgu_dreadnoughtrdm": "Plague Dreadnought",
+  "unit_dgu_invictor": "Plague Hulk",
+  "unit_dgu_gladiator_reaper": "Chaos Predator",
+  "unit_dgu_gladiator_valiant": "Chaos Vindicator",
+  "unit_dgu_repulsorexec": "Chaos Land Raider",
+  "unit_dgu_primarch": "Mortarion",
+  "unit_dgu_termcptuniq": "Lord of Contagion",
+  "unit_dgu_chflibruniq": "Malignant Plaguecaster",
+  "unit_dgu_chaplainuniq": "Herald of Nurgle",
+  "unit_dgu_phoboscptuniq": "Plague Champion",
+  "bdg_dgu_hq": "Desecrated Stronghold",
+  "bdg_dgu_production1": "Chaos Temple",
+  "bdg_dgu_production2": "Machine Pit",
+  "bdg_dgu_production3": "Daemon Pit",
+  "bdg_dgu_researchcenter": "Sacrificial Circle",
+  "bdg_dgu_redeployment": "Warp Gate",
+  "bdg_dgu_droppod": "Dreadclaw",
+  "bdg_dgu_listeningpost": "Listening Post",
+  "bdg_dgu_powergenerator": "Plasma Generator",
+  "bdg_dgu_powernode": "Power Node",
+  "bdg_dgu_turretsmall": "Heavy Bolter Turret",
+  "bdg_dgu_turretlarge": "Hellfire Tower",
+  "strat_dgu_attack_bombingrun": "Heldrake Strike",
+  "strat_dgu_attack_orbitalbeam": "Warp Storm",
+  "strat_dgu_buff_veterancy": "Dark Favour",
+  "strat_dgu_debuff_globalcombat": "Curse of Chaos",
+  "strat_dgu_util_globalreveal": "Warp Sight",
+  "abi_dgu_chflibruniq_smite": "Doombolt",
+  "abi_dgu_chflibruniq_nullzone": "Warp Rift",
+  "abi_dgu_chflibruniq_shield": "Warp Shield",
+  "abi_dgu_chflibruniq_aoe_attack": "Chains of Torment",
+  "abi_dgu_chflibruniq_rapid": "Warptime",
+  "abi_dgu_chaplainuniq_charge": "Dark Zeal",
+  "abi_dgu_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "abi_dgu_chaplainuniq_boost_defense": "Litany of Despair",
+  "abi_dgu_chaplainuniq_boost_offence": "Dark Sermon",
+  "abi_dgu_phoboscptuniq_snipershot": "Killing Shot",
+  "abi_dgu_phoboscptuniq_bomb_plant": "Blight Charge",
+  "abi_dgu_phoboscptuniq_vision": "Dark Omen",
+  "abi_dgu_termcptuniq_battlecry": "Dark Glory",
+  "abi_dgu_termcptuniq_active_defence": "Mark of Chaos",
+  "abi_dgu_lion_battlecry": "Daemonic Roar",
+  "abi_dgu_lion_charge": "Daemonic Charge",
+  "strat_dgu_reinforce_eliminator": "Blight Launchers Reinforcements",
+  "strat_dgu_reinforce_outrider": "Blight Drones Reinforcements",
+  "strat_dgu_reinforce_terminator": "Blightlord Terminators Reinforcements",
+  "upg_dgu_sergeants": "Aspiring Champions",
+  "upg_dgu_intercessorsgt_hmrplasma": "Champion: Power Maul and Plasma Pistol",
+  "upg_dgu_intercessorsgt_pwrflame": "Champion: Power Sword and Hand Flamer",
+  "upg_dgu_intercessorsgt_plasma_supercharge": "Champion: Overcharged Plasma",
+  "upg_dgu_asintercessorsgt_chainswdplasma": "Skull Champion: Chainsword and Plasma Pistol",
+  "upg_dgu_asintercessorsgt_hmrbolt": "Skull Champion: Power Maul and Bolt Pistol",
+  "upg_dgu_asintercessorsgt_hmrplasma": "Skull Champion: Power Maul and Plasma Pistol",
+  "upg_dgu_asintercessorsgt_pwrbolt": "Skull Champion: Power Sword and Bolt Pistol",
+  "upg_dgu_asintercessorsgt_pwrflame": "Skull Champion: Power Sword and Hand Flamer",
+  "upg_dgu_asintercessorsgt_plasma_supercharge": "Skull Champion: Overcharged Plasma",
+  "upg_dgu_asintjumppacksgt_chainswdplasma": "Raptor Champion: Chainsword and Plasma Pistol",
+  "upg_dgu_asintjumppacksgt_hmrbolt": "Raptor Champion: Power Maul and Bolt Pistol",
+  "upg_dgu_asintjumppacksgt_hmrplasma": "Raptor Champion: Power Maul and Plasma Pistol",
+  "upg_dgu_asintjumppacksgt_pwrbolt": "Raptor Champion: Power Sword and Bolt Pistol",
+  "upg_dgu_asintjumppacksgt_pwrflame": "Raptor Champion: Power Sword and Hand Flamer",
+  "upg_dgu_asintjumppacksgt_pwrplasma": "Raptor Champion: Power Sword and Plasma Pistol",
+  "upg_dgu_eliminatorsgt_instigatorcarbine": "Noise Champion: Sonic Carbine",
+  "upg_dgu_intercessor_autoboltrifle": "Rapid-Fire Bolters",
+  "upg_dgu_intercessor_stalkerboltrifle": "Marksman Bolters",
+  "upg_dgu_intercessor_auxgrenade": "Grenade Launchers",
+  "upg_dgu_intercessor_grenade_ability": "Frag Grenades",
+  "upg_dgu_intercessor_pyreblaster": "Flamers",
+  "upg_dgu_asintjumppack_chainswd": "Raptor Chainswords",
+  "upg_dgu_jumppack_ability": "Jump Pack Assault",
+  "upg_dgu_eliminator_lasfusil": "Blastmasters",
+  "upg_dgu_eradic_heavymeltarifle": "Multi-meltas",
+  "upg_dgu_infiltrat_heal": "Dark Chirurgery",
+  "upg_dgu_terminator_assaultcannon": "Reaper Autocannon",
+  "upg_dgu_terminator_hvyflamer": "Heavy Flamer",
+  "upg_dgu_dreadnoughtrdm_onsgatling": "Reaper Autocannon",
+  "upg_dgu_dreadnoughtrdm_plasmainci": "Plasma Cannon",
+  "upg_dgu_dreadnoughtrdm_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_dgu_dreadnoughtrdm_icarusrocketpod": "Havoc Launcher",
+  "upg_dgu_invictor_incendium": "Twin Heavy Flamer",
+  "upg_dgu_invictor_twinautocannon": "Reaper Autocannon",
+  "upg_dgu_invictor_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_dgu_gladiator_reaper": "Autocannon Turret",
+  "upg_dgu_gladiator_valiant": "Demolisher Cannon",
+  "upg_dgu_gladiator_icarus": "Havoc Launcher",
+  "upg_dgu_repulsorexec_lasdestroyer": "Twin Lascannon",
+  "upg_dgu_repulsorexec_plasmainci": "Plasma Destroyer",
+  "upg_dgu_repulsorexec_plasmainci_overcharge": "Plasma Destroyer Overcharge",
+  "upg_dgu_repulsorexec_fragstormgrenadelauncher": "Frag Launcher",
+  "upg_dgu_repulsorexec_icarusrocketpod": "Havoc Launcher",
+  "upg_dgu_production1_upgrade1": "Expand Chaos Temple",
+  "upg_dgu_production2_upgrade1": "Expand Machine Pit",
+  "upg_dgu_production3_upgrade1": "Expand Daemon Pit",
+  "upg_dgu_powergenerator": "Plasma Generator",
+  "upg_dgu_listeningpost_upgrade1": "Fortify Listening Post",
+  "upg_dgu_listeningpost_upgrade2": "Fortify Listening Post II",
+  "upg_dgu_turretlarge_heavyflamer": "Hellfire Flamers",
+  "upg_dgu_turretsmall_twinlastalon": "Twin Lascannon",
+  "upg_dgu_chflibruniq_smite_ability": "Doombolt",
+  "upg_dgu_chflibruniq_smite_lightning": "Doombolt: Warp Lightning",
+  "upg_dgu_chflibruniq_smite_stun": "Doombolt: Daze",
+  "upg_dgu_chflibruniq_nullzone": "Warp Rift",
+  "upg_dgu_chflibruniq_shield": "Warp Shield",
+  "upg_dgu_chflibruniq_aoe_attack": "Chains of Torment",
+  "upg_dgu_chflibruniq_rapid": "Warptime",
+  "upg_dgu_chflibruniq_weapon_forcestaff": "Force Staff",
+  "upg_dgu_chflibruniq_attach_buff": "Sorcerer's Coven",
+  "upg_dgu_chflibruniq_attach_buff_boost": "Coven: Warp Fury",
+  "upg_dgu_chflibruniq_attach_buff_defensive": "Coven: Warp Wards",
+  "upg_dgu_chaplainuniq_charge": "Dark Zeal",
+  "upg_dgu_chaplainuniq_boost_melee": "Litany of Slaughter",
+  "upg_dgu_chaplainuniq_boost_defense": "Litany of Despair",
+  "upg_dgu_chaplainuniq_boost_offence": "Dark Sermon",
+  "upg_dgu_chaplainuniq_boost_charge": "Litany of Wrath",
+  "upg_dgu_chaplainuniq_boost_delaydeath": "Litany of Defiance",
+  "upg_dgu_chaplainuniq_lowhpbonus": "Bloodied Fervour",
+  "upg_dgu_chaplainuniq_weapon_default": "Accursed Crozius",
+  "upg_dgu_chaplainuniq_attach_buff": "Bearer's Congregation",
+  "upg_dgu_chaplainuniq_attackers_debuff": "Aura of Dread",
+  "upg_dgu_phoboscptuniq_snipershot_ability": "Killing Shot",
+  "upg_dgu_phoboscptuniq_bettersniper": "Killing Shot: Honed",
+  "upg_dgu_phoboscptuniq_bomb_plant_ability": "Blight Charge",
+  "upg_dgu_phoboscptuniq_vision": "Dark Omen",
+  "upg_dgu_phoboscptuniq_stealth": "Shroud of Shadow",
+  "upg_dgu_phoboscptuniq_attach_buff": "Champion's Warband",
+  "upg_dgu_phoboscptuniq_attach_buff_stealth": "Warband: Shrouded",
+  "upg_dgu_phoboscptuniq_target_debuff": "Mark for Death",
+  "upg_dgu_phoboscptuniq_weapon_plasma": "Combi-plasma",
+  "upg_dgu_phoboscptuniq_weapon_default": "Champion's Bolter",
+  "upg_dgu_termcptuniq_battlecry_buff": "Dark Glory",
+  "upg_dgu_termcptuniq_active_defence": "Mark of Chaos",
+  "upg_dgu_termcptuniq_weapon_assaultcannon": "Reaper Autocannon",
+  "upg_dgu_termcptuniq_weapon_hammer": "Daemon Maul",
+  "upg_dgu_termcptuniq_weapon_default": "Daemon Blade",
+  "upg_dgu_termcptuniq_attach_buff": "Lord's Retinue",
+  "upg_dgu_termcptuniq_attach_buff_toughness": "Retinue: Hardened",
+  "upg_dgu_termcptuniq_passive_defence": "Warp-Forged Plate",
+  "upg_dgu_termcptuniq_melee_passive": "Blade Mastery",
+  "upg_dgu_lion_battlecry": "Daemonic Roar",
+  "upg_dgu_lion_charge": "Daemonic Charge",
+  "res_dgu_advancedprod_damage_1": "Daemonforged Weapons I",
+  "res_dgu_advancedprod_damage_2": "Daemonforged Weapons II",
+  "res_dgu_advancedprod_damage_3": "Daemonforged Weapons III",
+  "res_dgu_basebuildings_health_1": "Hardened Structures",
+  "res_dgu_basicinfantry_health_1": "Unholy Vigour I",
+  "res_dgu_basicinfantry_health_2": "Unholy Vigour II",
+  "res_dgu_basicinfantry_health_3": "Unholy Vigour III",
+  "res_dgu_conquerspeed_1": "Swift Conquest I",
+  "res_dgu_conquerspeed_2": "Swift Conquest II",
+  "res_dgu_droppod_strength_1": "Dreadclaw Plating",
+  "res_dgu_droppod_weapons_1": "Dreadclaw Weapons",
+  "res_dgu_fortifications_health_1": "Reinforced Turrets I",
+  "res_dgu_fortifications_health_2": "Reinforced Turrets II",
+  "res_dgu_gladiator_armor_1": "Tank Armour I",
+  "res_dgu_gladiator_armor_2": "Tank Armour II",
+  "res_dgu_listeningposts_health_1": "Listening Post Plating I",
+  "res_dgu_listeningposts_health_2": "Listening Post Plating II",
+  "res_dgu_listeningposts_health_3": "Listening Post Plating III",
+  "res_dgu_outrider_meleedamage_1": "Biker Chainblades",
+  "res_dgu_power_income_1": "Plasma Siphon I",
+  "res_dgu_power_income_2": "Plasma Siphon II",
+  "res_dgu_power_income_3": "Plasma Siphon III",
+  "res_dgu_production2_productionspeed_terminator": "Terminator Muster",
+  "res_dgu_production3_xp_buff_1": "Long War Veterans",
+  "res_dgu_productionspeed_prod1": "Temple Muster",
+  "res_dgu_redeployment_slots_1": "Warp Gate Capacity",
+  "res_dgu_repulsor": "Chaos Land Raider",
+  "res_dgu_reserve_slots_1": "Reserve Capacity",
+  "res_dgu_reservespeed_1": "Swift Reserves",
+  "res_dgu_resistance_meleedamage_1": "Warp-Hardened Armour",
+  "res_dgu_runandgun_buff_1": "Relentless Advance",
+  "res_dgu_startingunits_armor_1": "Scavenged Armour",
+  "res_dgu_stealth_strength_1": "Shrouding Rites",
+  "res_dgu_tank_invulsave_1": "Daemonic Wards",
+  "res_dgu_veterancy_common_1": "Blooded Warband",
+  "res_dgu_veterancy_production2_1": "Blooded Engines",
+  "res_dgu_walker_toughness_1": "Dreadnought Hide",
+  "res_dgu_walkers_health_1": "Dreadnought Frame I",
+  "res_dgu_walkers_health_2": "Dreadnought Frame II",
+  "res_dgu_weaponbuff_flamethrowers_1": "Warpflame"
+ },
+ "words": [
+  [
+   "Invictor Tactical Warsuit Squad",
+   "Plague Hulk"
+  ],
+  [
+   "Redemptor Dreadnought Squad",
+   "Plague Dreadnought"
+  ],
+  [
+   "Assault Intercessor Squad",
+   "Plague Cleavers"
+  ],
+  [
+   "Invictor Tactical Warsuit",
+   "Plague Hulk"
+  ],
+  [
+   "Bladeguard Veteran Squad",
+   "Plaguebearers"
+  ],
+  [
+   "Redemptor Dreadnought",
+   "Plague Dreadnought"
+  ],
+  [
+   "Assault Intercessor",
+   "Plague Cleavers"
+  ],
+  [
+   "Bladeguard Veteran",
+   "Plaguebearers"
+  ],
+  [
+   "Infiltrator Squad",
+   "Poxwalkers"
+  ],
+  [
+   "Intercessor Squad",
+   "Plague Marines"
+  ],
+  [
+   "Thunderhawk Relay",
+   "Warp Gate"
+  ],
+  [
+   "Hammerfall Bunker",
+   "Hellfire Tower"
+  ],
+  [
+   "Eliminator Squad",
+   "Blight Launchers"
+  ],
+  [
+   "Eradicator Squad",
+   "Melta Plague Marines"
+  ],
+  [
+   "Terminator Squad",
+   "Blightlord Terminators"
+  ],
+  [
+   "Tarantula Turret",
+   "Heavy Bolter Turret"
+  ],
+  [
+   "Chapel Barracks",
+   "Chaos Temple"
+  ],
+  [
+   "Space Marines",
+   "Death Guard"
+  ],
+  [
+   "Auspex Shrine",
+   "Listening Post"
+  ],
+  [
+   "Space Marine",
+   "Death Guard"
+  ],
+  [
+   "Chapter Keep",
+   "Desecrated Stronghold"
+  ],
+  [
+   "Infiltrator",
+   "Poxwalkers"
+  ],
+  [
+   "Intercessor",
+   "Plague Marines"
+  ],
+  [
+   "Eliminator",
+   "Blight Launchers"
+  ],
+  [
+   "Eradicator",
+   "Melta Plague Marines"
+  ],
+  [
+   "Terminator",
+   "Blightlord Terminators"
+  ],
+  [
+   "Strategium",
+   "Sacrificial Circle"
+  ],
+  [
+   "Drop Pod",
+   "Dreadclaw"
+  ],
+  [
+   "Chapter",
+   "Warband"
+  ],
+  [
+   "Armoury",
+   "Machine Pit"
+  ],
+  [
+   "Sanctum",
+   "Daemon Pit"
+  ]
+ ]
+}
