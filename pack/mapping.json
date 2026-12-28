@@ -316,7 +316,9 @@
       "fire": [
         "special_attack_energy_blast"
       ],
-      "die": []
+      "die": [
+        "fly_die"
+      ]
     },
     "lord": {
       "source": "lord",

@@ -490,8 +490,11 @@
     "fire": [
      "special_attack_energy_blast"
     ],
-    "die": []
+    "die": [
+     "fly_die"
+    ]
    },
+   "args": "--borrow daemon_prince_tzeentch=fly_die",
    "race": "daemons",
    "teamcolour": "deamons_race/daemons_of_nurgle.teamcolour",
    "surface": {
