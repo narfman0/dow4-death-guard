@@ -129,7 +129,9 @@ is by KING Art Games.
 - **Models:** 37 of 37 photographed in the last tour.
 - **Skirmish AI:** check match **won** (this faction on VeryHard with two stock allies against three VeryEasy opponents, one map).
 - **Resource:** **Contagion**: Spreads with every point held and with time.
-- **Mortarion** is a stand-in in this pack: the model is Ultimate Apocalypse's Daemon Prince of Nurgle. A model of your own goes over it as `models/override/mortarion.tyrm` (`tools/pack_override.py`).
+- **Mortarion** is a 3D-print sculpt: "Smelly moth man" by **loveofthegame** ([Cults3D](https://cults3d.com/en/3d-model/game/smelly-moth-man)). Changed by this project: the rock and small extras left out, reduced for the game, coloured, given a skeleton and
+  animations. The sculpt stays loveofthegame's and is not under this repository's licence: ask the maker before using it for anything else.
+  In the Army Painter he keeps his own colours in every scheme.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
 Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.

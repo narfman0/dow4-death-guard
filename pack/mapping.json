@@ -298,26 +298,24 @@
       "height": 5.0
     },
     "mortarion": {
-      "source": "mortarion",
+      "source": "stl_mortarion",
+      "height": 7.6,
+      "moveSpeed": 2.4,
       "idle": [
-        "idle_1",
-        "idle_2",
-        "idle_3"
+        "idle_1"
       ],
       "move": [
         "run_1"
       ],
       "melee": [
         "melee_1",
-        "melee_2",
-        "melee_3"
+        "melee_2"
       ],
-      "height": 8.2,
       "fire": [
-        "special_attack_energy_blast"
+        "fire_1"
       ],
       "die": [
-        "fly_die"
+        "die_1"
       ]
     },
     "lord": {
