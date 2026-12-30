@@ -15,6 +15,7 @@
      "idle_2a",
      "idle_3a"
     ],
+    "moveSpeed": 3,
     "move": [
      "move_run_1",
      "move_run_2"
@@ -57,6 +58,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 6.4,
     "move": [
      "move_run_1"
     ],
@@ -96,6 +98,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 6.4,
     "move": [
      "move_run_1"
     ],
@@ -135,6 +138,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 6.3,
     "move": [
      "move_run_1"
     ],
@@ -171,6 +175,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 5.7,
     "move": [
      "move_run_1"
     ],
@@ -209,6 +214,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 7,
     "move": [
      "move_run_1"
     ],
@@ -255,6 +261,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 5.9,
     "move": [
      "move_run_1"
     ],
@@ -284,6 +291,7 @@
      "idle_pistol_2",
      "idle_pistol_3"
     ],
+    "moveSpeed": 9.7,
     "move": [
      "run_pistol"
     ],
@@ -315,6 +323,7 @@
      "idle_1",
      "idle_2"
     ],
+    "moveSpeed": 9.7,
     "move": [
      "run_1"
     ],
@@ -351,6 +360,7 @@
      "idle_1",
      "idle_2"
     ],
+    "moveSpeed": 3.5,
     "move": [
      "run_1"
     ],
@@ -378,6 +388,7 @@
      "idle_01",
      "idle_02"
     ],
+    "moveSpeed": 3.6,
     "move": [
      "move_01"
     ],
@@ -412,6 +423,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 3,
     "move": [
      "move"
     ],
@@ -446,6 +458,7 @@
      "idle_1",
      "idle_2"
     ],
+    "moveSpeed": 4.3,
     "move": [
      "run_1"
     ],
@@ -521,6 +534,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 12.4,
     "move": [
      "daemon_hammer_run_1"
     ],
@@ -549,6 +563,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 9.5,
     "move": [
      "run_1"
     ],
@@ -579,6 +594,7 @@
      "idle_02",
      "idle_03"
     ],
+    "moveSpeed": 3,
     "move": [
      "move_01"
     ],
@@ -624,6 +640,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 7.4,
     "move": [
      "move_run_1"
     ],
@@ -651,6 +668,7 @@
     "idle": [
      "idle_1"
     ],
+    "moveSpeed": 4.8,
     "move": [
      "run_1"
     ],
