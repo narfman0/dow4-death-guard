@@ -54,6 +54,34 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 | Herald of Nurgle | `unit_spm_chaplainuniq*` |
 | Plague Champion | `unit_spm_phoboscptuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* The Death Guard walk slowly through enemy fire, and
+whatever comes near them rots. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
+effects and sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Poxwalkers | They now **walk up and fight by hand** and no longer shoot; Shroud of Flies (unseen from a distance); equipment: Spreading Sickness (more Contagion) or The Dead Rise (lost members come back) |
+| Plague Marines | Blight Grenades; **Unfeeling March**: 30 % less damage taken for 10 s, but 30 % slower |
+| Plague Cleavers | **Filth-Caked Blades**: +25 % damage and more armour penetration for 8 s |
+| Rot Raptors | Jump Pack Assault |
+| Plaguebearers, Blight Drones | **Creeping Rot** (always on): enemies near them keep losing health and armour |
+| Blight Launchers | Shroud of Flies; **Blight Shell**: one heavy shell at up to 50 m |
+| Melta Plague Marines | **Unfeeling March** |
+| Blightlord Terminators | **Warp Step**: gone, and there again within 45 m |
+| Plague Dreadnought | Frag Launcher or Plasma Cannon: Overcharge; **Fire Frenzy**: 50 % faster attacks for 8 s, but 20 % more damage taken |
+| Plague Hulk | Frag Launcher; **Corroding Fog**: enemies within 50 m lose armour and take 15 % more damage for 8 s |
+| Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
+| Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
+| Mortarion | Daemonic Roar, Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 20 % less damage |
+| Lord of Contagion | Call to Slaughter; equipment: Choking Miasma, Warp Withdrawal, Fire Overwatch |
+| Malignant Plaguecaster | Doombolt; equipment: Warp Lightning, Plague Wind, Warp Shield |
+| Herald of Nurgle | Nurgle's Blessing (always on); equipment: **Raise the Dead** (calls a squad of Poxwalkers), Dark Sermon, Litany of Endurance |
+| Plague Champion | Killing Shot, Shroud of Flies; equipment: Blight Charge |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
 ## Buildings
 
 | Death Guard | Space Marines building it is a twin of |
