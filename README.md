@@ -56,7 +56,9 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* The Death Guard walk slowly through enemy fire, and
+![Mortarion, the four commanders' wargear, six units with their abilities, three buildings with their research](docs/panels.jpg)
+
+*Tested in matches, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Death Guard walk slowly through enemy fire, and
 whatever comes near them rots. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
 effects and sounds are stock. **New** ones are in bold.
 
@@ -74,7 +76,7 @@ effects and sounds are stock. **New** ones are in bold.
 | Plague Hulk | Frag Launcher; **Corroding Fog**: enemies within 50 m lose armour and take 15 % more damage for 8 s |
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
-| Mortarion | Daemonic Roar, Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 20 % less damage |
+| Mortarion | Daemonic Roar (+75 % damage, 50 % less damage taken near him for 15 s), Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 10 % less damage |
 | Lord of Contagion | Call to Slaughter; equipment: Choking Miasma, Warp Withdrawal, Fire Overwatch |
 | Malignant Plaguecaster | Doombolt; equipment: Warp Lightning, Plague Wind, Warp Shield |
 | Herald of Nurgle | Nurgle's Blessing (always on); equipment: **Raise the Dead** (calls a squad of Poxwalkers), Dark Sermon, Litany of Endurance |
@@ -172,4 +174,4 @@ is by KING Art Games.
   In the Army Painter he keeps his own colours in every scheme.
 - **Buildings** are the Chaos Space Marines' in this legion's colours.
 
-Not tested: playing it by hand, the HUD colour, voices by ear, animations judged in motion, stratagem and ability names on screen, other maps, matches between two Chaos factions.
+Not tested: playing it by hand, voices by ear, animations judged in motion, other maps, matches between two Chaos factions.

@@ -15,7 +15,8 @@
   "abi_dgu_fire_frenzy": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_dreadnoughtrdm"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0.5}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.2]]},
   "abi_dgu_corroding_fog": {"like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_spm_invictor"], "radius": 50, "duration": 8, "cooldown": 50, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_spm_chflibruniq_nullzone", "IncomingDamageMultiplier", 0.15], ["buff_spm_chflibruniq_nullzone", "Armor", -1]], "auto": "gorkanaut_selfDmgBuff"},
   "abi_dgu_smoke_launchers": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]]},
-  "abi_dgu_death_lords_endurance": {"like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0, "IncomingDamageMultiplier": -0.2}},
+  "abi_dgu_death_lords_endurance": {"like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0, "IncomingDamageMultiplier": -0.1}},
+  "abi_spm_lion_battlecry": {"buff": {"IncomingDamageMultiplier": -0.5}, "_comment": "-0.8 as it stands. Shares of damage taken add up: with Death Lord's Endurance (then -0.2) nobody near Mortarion took any damage; now -0.5 and -0.1, so that Unfeeling March (-0.3) or Smoke Launchers (-0.35) on top still leave something"},
   "abi_spm_chaplainuniq_charge": {"like": "abi_nec_skorpekhlduniq_spawn_skorpekh", "calls": "unit_spm_infiltrat_boltcarbine_default", "cooldown": 120},
   "abi_spm_chaplainuniq_boost_offence": {"auto": "combat_aoe_buff"}
  },
