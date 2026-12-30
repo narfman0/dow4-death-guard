@@ -30,6 +30,7 @@
    "donor": "unit_spm_primarch_lion",
    "name": "Mortarion",
    "card": "mortarion",
+   "primarch": true,
    "blurb": "The Death Lord, Daemon Primarch of Nurgle (Primarch rules)."
   },
   {
