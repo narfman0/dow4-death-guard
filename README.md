@@ -13,10 +13,10 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 | Commander | Rules of | |
 |---|---|---|
-| Lord of Contagion | `unit_spm_termcptuniq_default` | Reaps with the great scythe (Terminator Captain rules). |
-| Malignant Plaguecaster | `unit_spm_chflibruniq_default` | Breathes plague (Chief Librarian rules). |
-| Herald of Nurgle | `unit_spm_chaplainuniq_default` | Counts the poxes aloud (Chaplain rules). |
-| Plague Champion | `unit_spm_phoboscptuniq_default` | Walks where nothing lives (Phobos Captain rules). |
+| Lord of Contagion | `unit_spm_termcptuniq_default` | Reaps with the great scythe. |
+| Malignant Plaguecaster | `unit_spm_chflibruniq_default` | Breathes plague. |
+| Herald of Nurgle | `unit_spm_chaplainuniq_default` | Counts the poxes aloud. |
+| Plague Champion | `unit_spm_phoboscptuniq_default` | Walks where nothing lives. |
 
 ### Mortarion: bought during the match
 

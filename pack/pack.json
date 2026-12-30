@@ -31,35 +31,35 @@
    "name": "Mortarion",
    "card": "mortarion",
    "primarch": true,
-   "blurb": "The Death Lord, Daemon Primarch of Nurgle (Primarch rules)."
+   "blurb": "The Death Lord, Daemon Primarch of Nurgle."
   },
   {
    "id": "unit_dgu_lord",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Lord of Contagion",
    "card": "lord",
-   "blurb": "Reaps with the great scythe (Terminator Captain rules)."
+   "blurb": "Reaps with the great scythe."
   },
   {
    "id": "unit_dgu_sorcerer",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Malignant Plaguecaster",
    "card": "sorcerer",
-   "blurb": "Breathes plague (Chief Librarian rules)."
+   "blurb": "Breathes plague."
   },
   {
    "id": "unit_dgu_herald",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Herald of Nurgle",
    "card": "herald",
-   "blurb": "Counts the poxes aloud (Chaplain rules)."
+   "blurb": "Counts the poxes aloud."
   },
   {
    "id": "unit_dgu_champion",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Plague Champion",
    "card": "champion",
-   "blurb": "Walks where nothing lives (Phobos Captain rules)."
+   "blurb": "Walks where nothing lives."
   }
  ],
  "resource": {
