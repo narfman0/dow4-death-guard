@@ -76,7 +76,7 @@ effects and sounds are stock. **New** ones are in bold.
 | Plague Hulk | Frag Launcher; **Corroding Fog**: enemies within 50 m lose armour and take 15 % more damage for 8 s |
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
-| Mortarion | Daemonic Roar (+75 % damage, 50 % less damage taken near him for 15 s), Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 10 % less damage |
+| Mortarion | Daemonic Roar (+75 % damage, 80 % less damage taken near him for 15 s), Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 20 % less damage |
 | Lord of Contagion | Call to Slaughter; equipment: Choking Miasma, Warp Withdrawal, Fire Overwatch |
 | Malignant Plaguecaster | Doombolt; equipment: Warp Lightning, Plague Wind, Warp Shield |
 | Herald of Nurgle | Nurgle's Blessing (always on); equipment: **Raise the Dead** (calls a squad of Poxwalkers), Dark Sermon, Litany of Endurance |
