@@ -1,5 +1,7 @@
 {
  "names": {
+  "unit_dgu_infernus_pyreblaster_role": "Flamer Infantry",
+  "unit_dgu_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
   "unit_dgu_mortarion_name": "Mortarion",
   "unit_dgu_lord_name": "Lord of Contagion",
   "unit_dgu_sorcerer_name": "Malignant Plaguecaster",

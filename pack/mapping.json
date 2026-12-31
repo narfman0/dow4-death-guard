@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "plague_flamer"},
   "models": {
     "poxwalker": {
       "source": "poxwalker",

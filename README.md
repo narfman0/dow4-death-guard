@@ -57,6 +57,9 @@ get him.
 | Herald of Nurgle | `unit_spm_chaplainuniq*` |
 | Plague Champion | `unit_spm_phoboscptuniq*` |
 
+**Not in 0.6.0:** Plague Spewers are on sale, in the Chaos Temple beside the Plague Marines: 370 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
 ## Abilities
 
 ![Mortarion, the four commanders' wargear, six units with their abilities, three buildings with their research](docs/panels.jpg)
@@ -71,6 +74,7 @@ effects and sounds are stock. **New** ones are in bold.
 |---|---|
 | Poxwalkers | They now **walk up and fight by hand** and no longer shoot; Shroud of Flies (unseen from a distance); equipment: Spreading Sickness (more Contagion) or The Dead Rise (lost members come back) |
 | Plague Marines | Blight Grenades; **Unfeeling March**: 30 % less damage taken for 10 s, but 30 % slower |
+| Plague Spewers (not in 0.6.0) | Blight Grenades; **Unfeeling March** |
 | Plague Cleavers | **Filth-Caked Blades**: +25 % damage and more armour penetration for 8 s |
 | Rot Raptors | Jump Pack Assault |
 | Plaguebearers, Blight Drones | **Creeping Rot** (always on): enemies near them keep losing health and armour |
