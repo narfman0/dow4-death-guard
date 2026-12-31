@@ -748,7 +748,6 @@
         "TENTACLE_IDLE_1"
       ],
       "height": 15,
-      "yaw": 180,
       "_note": "shadow volumes left out; built box 8.0 high with the spire, 7.8 x 12.3 on the ground; the donor measures 18 x 11 x 24 m"
     },
     "bld_machine_pit": {
