@@ -4,16 +4,16 @@
     {"poxwalkers": 1, "plague": 0.6},
     {"poxwalkers": 0.6, "plague": 1, "spewers": 0.6},
     {"plague": 1, "spewers": 0.7, "cleavers": 0.4, "melta": 0.5},
-    {"plague": 0.5, "spewers": 0.3, "poxwalkers": 0.2, "cleavers": 0.2, "bearers": 0.8, "melta": 0.7, "blightlords": 1, "hulk": 1, "launchers": 0.4, "drones": 0.8},
+    {"plague": 0.24, "spewers": 0.24, "poxwalkers": 0.2, "cleavers": 0.32, "bearers": 1.28, "melta": 0.42, "blightlords": 2, "hulk": 0.48, "launchers": 0.2, "drones": 0.61},
     {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
     {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
     {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "blightlords": {"blightlords": 1.2, "bearers": 1.5, "dreadnought": 1.1, "raider": 0.5},
-    "hulks": {"hulk": 1, "dreadnought": 1.8, "spewers": 0.8},
-    "rot": {"plague": 0.8, "spewers": 0.8, "bearers": 1.4, "predator": 1.6, "dreadnought": 0.8, "drones": 0.8}
+    "blightlords": {"blightlords": 0.54, "bearers": 1.38, "dreadnought": 1.38, "raider": 0.37},
+    "hulks": {"hulk": 0.8, "dreadnought": 2, "spewers": 1.0},
+    "rot": {"plague": 0.48, "spewers": 1.63, "bearers": 1.05, "predator": 1.63, "dreadnought": 1.0, "drones": 0.64}
   },
   "army": [[2, 4], [3, 5], [4, 7], [6, 8], [7, 9], [9, 11], [11, 13]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
@@ -54,5 +54,20 @@
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
     "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "blightlords": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "hulks": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "rot": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"]
+  },
+  "research": {
+    "blightlords": ["res_spm_resistance_meleedamage_1", "res_spm_advancedprod_damage_1", "res_spm_veterancy_common_1", "res_spm_conquerspeed_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_walker_toughness_1", "res_spm_aoc_boost_1", "res_spm_startingunits_armor_1", "res_spm_production3_xp_buff_1", "res_spm_production2_productionspeed_terminator", "res_spm_reservespeed_skipmarker_1", "res_spm_reserve_slots_1", "res_spm_productionspeed_prod1", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"],
+    "hulks": ["res_spm_resistance_meleedamage_1", "res_spm_advancedprod_damage_1", "res_spm_tank_invulsave_1", "res_spm_walker_toughness_1", "res_spm_conquerspeed_1", "res_spm_veterancy_common_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_production2_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_production3_xp_buff_1", "res_spm_reservespeed_skipmarker_1", "res_spm_vanguard_armor_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_stealth_strength_1", "res_spm_production2_productionspeed_terminator", "res_spm_redeployment_slots_1", "res_spm_outrider_meleedamage_1"],
+    "rot": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_conquerspeed_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_advancedprod_damage_1", "res_spm_veterancy_common_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_walker_toughness_1", "res_spm_reservespeed_skipmarker_1", "res_spm_productionspeed_prod1", "res_spm_reserve_slots_1", "res_spm_production3_xp_buff_1", "res_spm_outrider_meleedamage_1", "res_spm_production2_productionspeed_terminator", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1"]
+  },
+  "stratagems": {
+    "blightlords": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "hulks": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "rot": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"]
   }
 }
