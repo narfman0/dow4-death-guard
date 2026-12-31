@@ -1,6 +1,6 @@
 {
  "units": [
-  {"id": "unit_dgu_mortarion", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
+  {"id": "unit_dgu_mortarion", "boards": false, "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
   {"id": "unit_dgu_lord", "donor": "unit_spm_termcptuniq_default"},
   {"id": "unit_dgu_sorcerer", "donor": "unit_spm_chflibruniq_default"},
   {"id": "unit_dgu_herald", "donor": "unit_spm_chaplainuniq_default"},
@@ -34,10 +34,10 @@
   "unit_spm_dreadnoughtrdm": {"hp": 1.05, "damage": 1.1, "speed": 0.95},
   "unit_spm_invictor": {"hp": 1.4, "damage": 1.2, "speed": 0.9, "cost": 1.4},
   "unit_spm_gladiator_valiant": {"hp": 0.9, "damage": 1.15},
-  "unit_spm_repulsorexec": {"hp": 1.1, "speed": 0.9, "cost": 1.1},
+  "unit_spm_repulsorexec": {"hp": 1.1, "speed": 0.9, "cost": 1.1, "transport": {"squads": 2}},
   "unit_spm_intercessor": {"hp": 1.3, "speed": 0.85, "cost": 1.15},
   "unit_spm_asintercessor": {"hp": 1.4, "speed": 0.9, "damage": 1.1, "cost": 1.25},
   "unit_spm_eradic": {"hp": 1.2, "speed": 0.85, "cost": 1.1},
-  "unit_spm_outrider": {"hp": 1.2, "speed": 0.85, "cost": 1.21}
+  "unit_spm_outrider": {"hp": 1.2, "speed": 0.85, "cost": 1.21, "boards": false}
  }
 }
