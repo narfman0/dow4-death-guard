@@ -1,10 +1,13 @@
 {
  "units": [
-  {"id": "unit_dgu_mortarion", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.5},
+  {"id": "unit_dgu_mortarion", "donor": "unit_spm_primarch_lion", "population": 20, "upkeep": 90},
   {"id": "unit_dgu_lord", "donor": "unit_spm_termcptuniq_default"},
   {"id": "unit_dgu_sorcerer", "donor": "unit_spm_chflibruniq_default"},
   {"id": "unit_dgu_herald", "donor": "unit_spm_chaplainuniq_default"},
   {"id": "unit_dgu_champion", "donor": "unit_spm_phoboscptuniq_default"}
+ ],
+ "offers": [
+  {"at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_dgu_mortarion", "price": [1200, 150], "time": 45, "needs": "bdg_spm_production3_s2"}
  ],
  "abilities": {
   "abi_dgu_unfeeling_march": {"like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor", "unit_spm_eradic"], "without": ["DamageTarget"], "duration": 10, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.3]]},
