@@ -34,8 +34,8 @@ get him.
 
 ### The Rotting Belfry and The Last Toll
 
-Not in 0.6.0; needs a shared plugin newer than that. The Last Toll is the Death Guard's avatar: a hollow giant inside a cracked bronze bell, 12 m high, the biggest thing on the
-field. No building sells him. You pay for him in squads:
+Not in 0.6.0; needs a shared plugin newer than that. The Last Toll is the Death Guard's avatar: a bloated, horned plague giant with a cracked bronze bell in one hand and a flail of skulls in the other,
+12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
 
 1. Own an **upgraded Daemon Pit** and build the **Rotting Belfry**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
 2. Select infantry and right-click on the belfry. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500.
@@ -49,7 +49,8 @@ belfry and use him on Hard and Very Hard.
 
 ![The Rotting Belfry and The Last Toll in a match](docs/last-toll.jpg)
 
-Model, animations and sounds are this project's own. He keeps his own colours in every scheme of the Army Painter.
+His body is jimjimjimmyjim's sculpt for 3D printing ([Thingiverse 4440306](https://www.thingiverse.com/thing:4440306)), repaired, painted, rigged and animated by this project; the belfry
+and the sounds are this project's own. Flesh, shoulder plate and rusty iron follow the army's colours in the Army Painter; the belfry keeps its own.
 
 ## Units
 
@@ -151,7 +152,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
    several factions go over each other; unpack the one with the highest version last, because each brings its own plugin.
 3. Pick **Death Guard** in the skirmish lobby's faction list.
 
-The download brings the faction's models, unit pictures and voices. All but The Last Toll and the Rotting Belfry are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Rotting Belfry is this project's own, The Last Toll a sculpt for 3D printing. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
