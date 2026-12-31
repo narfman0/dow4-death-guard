@@ -58,6 +58,8 @@ This comes with the first release after plugin 0.4.7. In the downloads up to the
 
 ![Mortarion, the four commanders' wargear, six units with their abilities, three buildings with their research](docs/panels.jpg)
 
+The Terminators, the Dreadnought, the Lord of Contagion and the Plague Marines carry the weapon you buy for them.
+
 *Tested in matches, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Death Guard walk slowly through enemy fire, and
 whatever comes near them rots. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
 effects and sounds are stock. **New** ones are in bold.

@@ -229,7 +229,13 @@
      "die_1",
      "die_2"
     ]
-   }
+   },
+   "keys": [
+    "spm_intercessor_auxgrenade*",
+    "mod_spm_intercessor_auxgrenade*",
+    "dgu_intercessor_auxgrenade*",
+    "dgu_wg_intercessor_auxgrenade*"
+   ]
   },
   "plague_champion": {
    "source": "plague_marine_champion",
@@ -427,7 +433,9 @@
     "move": [
      "move"
     ],
-    "melee": [],
+    "melee": [
+     "strike"
+    ],
     "fire": [
      "fire_1"
     ],
@@ -1200,6 +1208,212 @@
     "idle": [],
     "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
    }
+  },
+  "terminator_autocannon": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_nurgle",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "reaper_autocannon",
+    "man_reapers_d2"
+   ],
+   "mapping": {
+    "height": 4.3,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_autocannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Blightlord with the autocannon he bought; it hangs below his feet, so the height is raised to keep him his size"
+   },
+   "keys": [
+    "spm_terminator_assaultcannon*",
+    "mod_spm_terminator_assaultcannon*",
+    "dgu_terminator_assaultcannon*",
+    "dgu_wg_terminator_assaultcannon*"
+   ]
+  },
+  "terminator_flamer": {
+   "source": "chaos_lord_terminator",
+   "donor": [],
+   "show": [
+    "terminator_body_d2",
+    "foreleg_d2",
+    "standard_chest_armor",
+    "terminator_head_d201_nurgle",
+    "shoulder_undivided_01_d2",
+    "shoulder_undivided_parts_d2",
+    "shoulder_undivided_r_01_d2",
+    "weapon_combi_flamer",
+    "man_reapers_d2"
+   ],
+   "mapping": {
+    "height": 3.2,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 3.5,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Blightlord with the flamer he bought"
+   },
+   "keys": [
+    "spm_terminator_hvyflamer*",
+    "mod_spm_terminator_hvyflamer*",
+    "dgu_terminator_hvyflamer*",
+    "dgu_wg_terminator_hvyflamer*"
+   ]
+  },
+  "dreadnought_plasma": {
+   "source": "chaos_dreadnought",
+   "donor": [],
+   "args": "--show corpus,cloth_undivided,foot_r,foot_l,object01,object02,object03,object04,chaos_dreadnought_leg_left_shin,chaos_dreadnought_leg_left,chaos_dreadnought_leg_right_shin,chaos_dreadnought_leg_right,chaos_dreadnought_pelvis,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_l_panel,dreadnaught_melee_shoulder_r,weapon_plasma_cannon --clips idle_1,run_1,melee_1,melee_2,melee_3,weapon_r_fire_plasma_cannon,die_1",
+   "mapping": {
+    "height": 5.8,
+    "idle": [
+     "idle_1"
+    ],
+    "moveSpeed": 4.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "weapon_r_fire_plasma_cannon"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Dreadnought with the plasma cannon it bought"
+   },
+   "keys": [
+    "spm_dreadnoughtrdm_plasmainci*",
+    "mod_spm_dreadnoughtrdm_plasmainci*",
+    "dgu_dreadnoughtrdm_plasmainci*",
+    "dgu_wg_dreadnoughtrdm_plasmainci*"
+   ]
+  },
+  "lord_plasma": {
+   "source": "chaos_lord_nurgle",
+   "donor": [],
+   "show": [
+    "chaos_lord_man_reaper",
+    "left_shoulder_upgrade",
+    "right_shoulder_upgrade",
+    "standard_chest_armor",
+    "backpack",
+    "leg_plating_l",
+    "leg_plating_r",
+    "chaos_lord_head",
+    "chaos_lord_cloak",
+    "chaos_lord_torso",
+    "left_boot",
+    "right_boot",
+    "chaos_plasma_pistol"
+   ],
+   "mapping": {
+    "height": 3.6,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 12.4,
+    "move": [
+     "daemon_hammer_run_1"
+    ],
+    "melee": [
+     "daemon_hammer_melee_1",
+     "daemon_hammer_melee_2",
+     "daemon_hammer_melee_3"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Lord with the plasma pistol he bought"
+   },
+   "keys": [
+    "spm_termcptuniq_assaultcannon*",
+    "mod_spm_termcptuniq_assaultcannon*",
+    "dgu_termcptuniq_assaultcannon*",
+    "dgu_wg_termcptuniq_assaultcannon*"
+   ]
+  },
+  "plague_hulk_flamer": {
+   "source": "daemon_plague_hulk",
+   "donor": [],
+   "mapping": {
+    "height": 5.0,
+    "idle": [
+     "idle_1",
+     "idle_2"
+    ],
+    "moveSpeed": 4.3,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "fire_overlay_left"
+    ],
+    "die": [
+     "die"
+    ],
+    "_note": "the Plague Hulk's first weapon, the flamer in its left arm"
+   },
+   "race": "daemons",
+   "teamcolour": "deamons_race/daemons_of_nurgle.teamcolour",
+   "surface": {
+    "organic": true
+   },
+   "keys": [
+    "spm_invictor_incendium*",
+    "mod_spm_invictor_incendium*",
+    "dgu_invictor_incendium*",
+    "dgu_wg_invictor_incendium*"
+   ]
   }
  }
 }

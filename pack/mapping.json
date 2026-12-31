@@ -120,6 +120,31 @@
       ],
       "height": 2.8
     },
+    "marine_launcher": {
+      "source": "blight_launcher",
+      "file": "blight_launcher.tyrm",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 6.4,
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "idle_firing_plasma"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "height": 2.56
+    },
     "blight_launcher": {
       "source": "blight_launcher",
       "idle": [
@@ -276,7 +301,9 @@
         "die_1"
       ],
       "height": 2.4,
-      "melee": [],
+      "melee": [
+        "strike"
+      ],
       "aim": [
         {
           "yaw": "auto_cannon_horizontal_bone",
@@ -714,12 +741,134 @@
       "idle": [],
       "height": 8,
       "_note": "exhaust meshes left out; static: the model's idle clips move no bone and the built file came out without one; built box 7.14"
+    },
+    "terminator_autocannon": {
+      "source": "terminator_autocannon",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 3.5,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_autocannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 4.3,
+      "_note": "the Blightlord with the autocannon he bought; it hangs below his feet, so the height is raised to keep him his size"
+    },
+    "terminator_flamer": {
+      "source": "terminator_flamer",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 3.5,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "fire": [
+        "fire_1"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.2,
+      "_note": "the Blightlord with the flamer he bought"
+    },
+    "dreadnought_plasma": {
+      "source": "dreadnought_plasma",
+      "idle": [
+        "idle_1"
+      ],
+      "moveSpeed": 4.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "weapon_r_fire_plasma_cannon"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 5.8,
+      "_note": "the Dreadnought with the plasma cannon it bought"
+    },
+    "lord_plasma": {
+      "source": "lord_plasma",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 12.4,
+      "move": [
+        "daemon_hammer_run_1"
+      ],
+      "melee": [
+        "daemon_hammer_melee_1",
+        "daemon_hammer_melee_2",
+        "daemon_hammer_melee_3"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 3.6,
+      "_note": "the Lord with the plasma pistol he bought"
+    },
+    "plague_hulk_flamer": {
+      "source": "plague_hulk_flamer",
+      "idle": [
+        "idle_1",
+        "idle_2"
+      ],
+      "moveSpeed": 4.3,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "fire_overlay_left"
+      ],
+      "die": [
+        "die"
+      ],
+      "height": 5.0,
+      "_note": "the Plague Hulk's first weapon, the flamer in its left arm"
     }
   },
   "units": {
     "spm_infiltrat*": "poxwalker",
     "mod_spm_infiltrat*": "poxwalker",
     "dgu_infiltrat*": "poxwalker",
+    "spm_intercessor_auxgrenade*": "marine_launcher",
+    "mod_spm_intercessor_auxgrenade*": "marine_launcher",
+    "dgu_intercessor_auxgrenade*": "marine_launcher",
+    "dgu_wg_intercessor_auxgrenade*": "marine_launcher",
     "spm_intercessor*": "plague_marine",
     "mod_spm_intercessor*": "plague_marine",
     "dgu_intercessor*": "plague_marine",
@@ -756,6 +905,14 @@
     "spm_asintjumppacksgt*": "raptor_champion",
     "mod_spm_asintjumppacksgt*": "raptor_champion",
     "dgu_asintjumppacksgt*": "raptor_champion",
+    "spm_terminator_assaultcannon*": "terminator_autocannon",
+    "mod_spm_terminator_assaultcannon*": "terminator_autocannon",
+    "dgu_terminator_assaultcannon*": "terminator_autocannon",
+    "dgu_wg_terminator_assaultcannon*": "terminator_autocannon",
+    "spm_terminator_hvyflamer*": "terminator_flamer",
+    "mod_spm_terminator_hvyflamer*": "terminator_flamer",
+    "dgu_terminator_hvyflamer*": "terminator_flamer",
+    "dgu_wg_terminator_hvyflamer*": "terminator_flamer",
     "spm_terminator*": "terminator",
     "mod_spm_terminator*": "terminator",
     "dgu_terminator*": "terminator",
@@ -765,12 +922,20 @@
     "spm_outrider*": "drone",
     "mod_spm_outrider*": "drone",
     "dgu_outrider*": "drone",
+    "spm_invictor_incendium*": "plague_hulk_flamer",
+    "mod_spm_invictor_incendium*": "plague_hulk_flamer",
+    "dgu_invictor_incendium*": "plague_hulk_flamer",
+    "dgu_wg_invictor_incendium*": "plague_hulk_flamer",
     "spm_invictor*": "plague_hulk",
     "mod_spm_invictor*": "plague_hulk",
     "dgu_invictor*": "plague_hulk",
     "spm_primarch*": "mortarion",
     "mod_spm_primarch*": "mortarion",
     "dgu_primarch*": "mortarion",
+    "spm_termcptuniq_assaultcannon*": "lord_plasma",
+    "mod_spm_termcptuniq_assaultcannon*": "lord_plasma",
+    "dgu_termcptuniq_assaultcannon*": "lord_plasma",
+    "dgu_wg_termcptuniq_assaultcannon*": "lord_plasma",
     "spm_termcptuniq*": "lord",
     "mod_spm_termcptuniq*": "lord",
     "dgu_termcptuniq*": "lord",
@@ -783,6 +948,10 @@
     "spm_phoboscptuniq*": "champion",
     "mod_spm_phoboscptuniq*": "champion",
     "dgu_phoboscptuniq*": "champion",
+    "spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "dgu_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "dgu_wg_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
     "spm_dreadnoughtrdm*": "dreadnought",
     "mod_spm_dreadnoughtrdm*": "dreadnought",
     "dgu_dreadnoughtrdm*": "dreadnought",
