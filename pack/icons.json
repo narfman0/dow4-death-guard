@@ -157,6 +157,7 @@
   "abi_dgu_fire_frenzy": "abi_frenzy",
   "abi_dgu_corroding_fog": "abi_corrode",
   "abi_dgu_smoke_launchers": "abi_screen",
+  "abi_dgu_death_knell": "abi_weaken",
   "abi_dgu_death_lords_endurance": "abi_screen"
  },
  "keep": {},
