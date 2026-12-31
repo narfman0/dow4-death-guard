@@ -47,6 +47,8 @@ One belfry at a time, and none while he lives. He takes 40 population, and 150 r
 blighted for 30 seconds, for your troops too. He beats a mixed army of his price; anti-tank troops of his price are about even with him. Computer players build the
 belfry and use him on Hard and Very Hard.
 
+![The Rotting Belfry and The Last Toll in a match](docs/last-toll.jpg)
+
 Model, animations and sounds are this project's own. He keeps his own colours in every scheme of the Army Painter.
 
 ## Units
