@@ -4,7 +4,7 @@
  "teamcolour": "chaos_marine_race/deathguard.teamcolour",
  "models": {
   "avatar": {
-   "source": "own_last_toll",
+   "source": "own_plague_giant",
    "donor": [
     "dgu_avatar"
    ],
@@ -19,7 +19,8 @@
     ],
     "melee": [
      "melee_1",
-     "melee_2"
+     "melee_2",
+     "melee_3"
     ],
     "die": [
      "die_1"
@@ -29,7 +30,7 @@
     },
     "quiet": true,
     "height": 12,
-    "moveSpeed": 3.56
+    "moveSpeed": 3.20
    }
   },
   "belfry": {

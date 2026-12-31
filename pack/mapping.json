@@ -13,7 +13,8 @@
       ],
       "melee": [
         "melee_1",
-        "melee_2"
+        "melee_2",
+        "melee_3"
       ],
       "die": [
         "die_1"
@@ -23,8 +24,8 @@
       },
       "quiet": true,
       "height": 12,
-      "moveSpeed": 3.56,
-      "_note": "own model: dow4-factions art/leaders/last_toll, packed by tools/avatar_art.py"
+      "moveSpeed": 3.20,
+      "_note": "own model: dow4-factions art/leaders/plague_giant, packed by tools/avatar_art.py"
     },
     "belfry": {
       "source": "belfry",
