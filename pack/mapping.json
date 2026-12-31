@@ -77,6 +77,7 @@
     },
     "plague_cleaver": {
       "source": "plague_cleaver",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -172,6 +173,7 @@
     },
     "plague_champion": {
       "source": "plague_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -196,6 +198,7 @@
     },
     "raptor": {
       "source": "raptor",
+      "leftHanded": true,
       "idle": [
         "idle_pistol_1",
         "idle_pistol_2",
@@ -223,6 +226,7 @@
     },
     "raptor_champion": {
       "source": "raptor_champion",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -244,6 +248,7 @@
     },
     "terminator": {
       "source": "terminator",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -379,6 +384,7 @@
     },
     "lord": {
       "source": "lord",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -403,6 +409,7 @@
     },
     "sorcerer": {
       "source": "sorcerer",
+      "leftHanded": true,
       "idle": [
         "idle_2",
         "idle_3"
@@ -821,6 +828,7 @@
     },
     "terminator_autocannon": {
       "source": "terminator_autocannon",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -844,6 +852,7 @@
     },
     "terminator_flamer": {
       "source": "terminator_flamer",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2"
@@ -898,6 +907,7 @@
     },
     "lord_plasma": {
       "source": "lord_plasma",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
