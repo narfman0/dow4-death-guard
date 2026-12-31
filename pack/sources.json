@@ -3,6 +3,54 @@
  "speech": "chaos_marines",
  "teamcolour": "chaos_marine_race/deathguard.teamcolour",
  "models": {
+  "avatar": {
+   "source": "own_last_toll",
+   "donor": [
+    "dgu_avatar"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_1",
+     "idle_2"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "cast": {
+     "abi_dgu_death_knell": "cast_1"
+    },
+    "quiet": true,
+    "height": 12,
+    "moveSpeed": 3.56
+   }
+  },
+  "belfry": {
+   "source": "own_rotting_belfry",
+   "donor": [
+    "bdg_dgu_belfry"
+   ],
+   "mapping": {
+    "idle": [
+     "idle_1"
+    ],
+    "stages": {
+     "build": "build_1",
+     "fill": "fill_1",
+     "full": "idle_toll",
+     "fall": "die_1"
+    },
+    "height": 15,
+    "yaw": 180
+   }
+  },
   "poxwalker": {
    "source": "plague_zombie",
    "donor": [
