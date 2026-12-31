@@ -58,18 +58,18 @@ get him.
 | Herald of Nurgle | `unit_spm_chaplainuniq*` |
 | Plague Champion | `unit_spm_phoboscptuniq*` |
 
-**Not in 0.6.0:** Plague Spewers are on sale, in the Chaos Temple beside the Plague Marines: 370 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** Plague Spewers are on sale, in the Chaos Temple beside the Plague Marines: 370 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
+them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
 
 ## Transports
 
-Not in 0.6.0. The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Chaos Land Raider carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. Vehicles, walkers, Blight Drones and Mortarion stay outside. The computer player
 does not load its transports.
 
 New beside it: the **Chaos Rhino**, 280 requisition, 20 power, 20 seconds, from the first vehicle building, without its upgrade. It carries two squads, is faster than the
-tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs a shared plugin newer than 0.6.0.
+tanks and lightly armoured, and has only a combi-bolter against infantry. The computer player does not buy it. It needs the shared plugin 0.7.0.
 
 ## Abilities
 
@@ -85,7 +85,7 @@ effects and sounds are stock. **New** ones are in bold.
 |---|---|
 | Poxwalkers | They now **walk up and fight by hand** and no longer shoot; Shroud of Flies (unseen from a distance); equipment: Spreading Sickness (more Contagion) or The Dead Rise (lost members come back) |
 | Plague Marines | Blight Grenades; **Unfeeling March**: 30 % less damage taken for 10 s, but 30 % slower |
-| Plague Spewers (not in 0.6.0) | Blight Grenades; **Unfeeling March** |
+| Plague Spewers (new in 0.7.0) | Blight Grenades; **Unfeeling March** |
 | Plague Cleavers | **Filth-Caked Blades**: +25 % damage and more armour penetration for 8 s |
 | Rot Raptors | Jump Pack Assault |
 | Plaguebearers, Blight Drones | **Creeping Rot** (always on): enemies near them keep losing health and armour |
