@@ -389,6 +389,7 @@
    ],
    "args": "--vis vis_body_01,vis_head_01,vis_sword_01 --clips idle_01,idle_02,move_01,melee_attack_01,melee_attack_02,melee_attack_03,death",
    "mapping": {
+    "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
     "height": 2.6,
     "idle": [
      "idle_01",
@@ -424,6 +425,7 @@
    ],
    "args": "--clips idle_2,idle_3,move,fire_1,die_1",
    "mapping": {
+    "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
     "height": 2.4,
     "idle": [
      "idle_2",
@@ -461,6 +463,7 @@
     "invictor"
    ],
    "mapping": {
+    "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
     "height": 5.0,
     "idle": [
      "idle_1",
@@ -596,6 +599,7 @@
     "icon_nurgle"
    ],
    "mapping": {
+    "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
     "height": 3.3,
     "idle": [
      "idle_01",
@@ -1381,6 +1385,7 @@
    "source": "daemon_plague_hulk",
    "donor": [],
    "mapping": {
+    "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
     "height": 5.0,
     "idle": [
      "idle_1",

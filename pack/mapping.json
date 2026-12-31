@@ -266,6 +266,7 @@
     },
     "plaguebearer": {
       "source": "plaguebearer",
+      "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
       "idle": [
         "idle_01",
         "idle_02"
@@ -287,6 +288,7 @@
     },
     "drone": {
       "source": "drone",
+      "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
       "idle": [
         "idle_2",
         "idle_3"
@@ -322,6 +324,7 @@
     },
     "plague_hulk": {
       "source": "plague_hulk",
+      "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
       "idle": [
         "idle_1",
         "idle_2"
@@ -422,6 +425,7 @@
     },
     "herald": {
       "source": "herald",
+      "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
       "idle": [
         "idle_01",
         "idle_02",
@@ -919,6 +923,7 @@
     },
     "plague_hulk_flamer": {
       "source": "plague_hulk_flamer",
+      "paintedIn": [124, 112, 40, 73, 133, 87, 115, 99, 71],
       "idle": [
         "idle_1",
         "idle_2"
