@@ -1,6 +1,46 @@
 {
   "cards": {"infernus": "plague_flamer"},
   "models": {
+    "avatar": {
+      "source": "avatar",
+      "idle": [
+        "idle_1",
+        "idle_1",
+        "idle_2"
+      ],
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "cast": {
+        "abi_dgu_death_knell": "cast_1"
+      },
+      "quiet": true,
+      "height": 12,
+      "moveSpeed": 3.56,
+      "_note": "own model: dow4-factions art/leaders/last_toll, packed by tools/avatar_art.py"
+    },
+    "belfry": {
+      "source": "belfry",
+      "idle": [
+        "idle_1"
+      ],
+      "stages": {
+        "build": "build_1",
+        "fill": "fill_1",
+        "full": "idle_toll",
+        "fall": "die_1"
+      },
+      "height": 15,
+      "yaw": 180,
+      "_note": "own model: dow4-factions art/leaders/rotting_belfry, packed by tools/avatar_art.py"
+    },
     "poxwalker": {
       "source": "poxwalker",
       "height": 2.2,
@@ -990,6 +1030,8 @@
     }
   },
   "units": {
+    "dgu_avatar": "avatar",
+    "bdg_dgu_belfry*": "belfry",
     "spm_infiltrat*": "poxwalker",
     "mod_spm_infiltrat*": "poxwalker",
     "dgu_infiltrat*": "poxwalker",
