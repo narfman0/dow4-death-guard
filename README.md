@@ -61,7 +61,7 @@ His skin, shoulder pads and straps and the belfry's bells, rim, collars and bann
 | Plague Marines | `unit_spm_intercessor*` |
 | Plague Spewers | `unit_spm_infernus*` |
 | Plague Cleavers | `unit_spm_asintercessor*` |
-| Rot Raptors | `unit_spm_asintjumppack*` |
+| Plague Cleavers (Jump Packs): the same squad after the upgrade | `unit_spm_asintjumppack*` |
 | Plaguebearers | `unit_spm_bladeguard*` |
 | Blight Launchers | `unit_spm_eliminator*` |
 | Melta Plague Marines | `unit_spm_eradic*` |
@@ -108,7 +108,7 @@ whatever comes near them rots. The new abilities are built from abilities of the
 | Plague Marines | Blight Grenades; **Unfeeling March**: 30 % less damage taken for 10 s, but 30 % slower |
 | Plague Spewers (new in 0.7.0) | Blight Grenades; **Unfeeling March** |
 | Plague Cleavers | **Filth-Caked Blades**: +25 % damage and more armour penetration for 8 s |
-| Rot Raptors | Jump Pack Assault |
+| Plague Cleavers with jump packs | Jump Pack Assault, and **Filth-Caked Blades** stays |
 | Plaguebearers, Blight Drones | **Creeping Rot** (always on): enemies near them keep losing health and armour |
 | Blight Launchers | Shroud of Flies; **Blight Shell**: one heavy shell at up to 50 m |
 | Melta Plague Marines | **Unfeeling March** |
@@ -168,7 +168,7 @@ carries and Dawn of War: Soulstorm, and are not ours: see
 
 | Your game | Units |
 |---|---|
-| Warhammer 40,000: Space Marine 2 | 2: Rot Raptors, Plague Dreadnought |
+| Warhammer 40,000: Space Marine 2 | 1: Plague Dreadnought |
 
 They stay on your machine and are never part of a download.
 
@@ -197,10 +197,9 @@ is by KING Art Games.
 | ![Herald of Nurgle](docs/units/herald.jpg)<br>Herald of Nurgle | ![Plague Champion](docs/units/champion.jpg)<br>Plague Champion | ![Poxwalkers](docs/units/poxwalker.jpg)<br>Poxwalkers |
 | ![Plague Marines](docs/units/plague_marine.jpg)<br>Plague Marines | ![Plague Spewers](docs/units/plague_flamer.jpg)<br>Plague Spewers | ![Plague Cleavers](docs/units/plague_cleaver.jpg)<br>Plague Cleavers |
 | ![Melta Plague Marines](docs/units/plague_melta.jpg)<br>Melta Plague Marines | ![Blight Launchers](docs/units/blight_launcher.jpg)<br>Blight Launchers | ![Plague champion](docs/units/plague_champion.jpg)<br>Plague champion |
-| ![Rot Raptors](docs/units/raptor.jpg)<br>Rot Raptors | ![Raptor champion](docs/units/raptor_champion.jpg)<br>Raptor champion | ![Blightlord Terminators](docs/units/terminator.jpg)<br>Blightlord Terminators |
-| ![Plaguebearers](docs/units/plaguebearer.jpg)<br>Plaguebearers | ![Blight Drones](docs/units/drone.jpg)<br>Blight Drones | ![Plague Hulk](docs/units/plague_hulk.jpg)<br>Plague Hulk |
-| ![Plague Dreadnought](docs/units/dreadnought.jpg)<br>Plague Dreadnought | ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator |
-| ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |  |  |
+| ![Plague Cleavers (Jump Packs)](docs/units/plague_cleaver_jump.jpg)<br>Plague Cleavers (Jump Packs) | ![Blightlord Terminators](docs/units/terminator.jpg)<br>Blightlord Terminators | ![Plaguebearers](docs/units/plaguebearer.jpg)<br>Plaguebearers |
+| ![Blight Drones](docs/units/drone.jpg)<br>Blight Drones | ![Plague Hulk](docs/units/plague_hulk.jpg)<br>Plague Hulk | ![Plague Dreadnought](docs/units/dreadnought.jpg)<br>Plague Dreadnought |
+| ![Chaos Predator](docs/units/predator.jpg)<br>Chaos Predator | ![Chaos Vindicator](docs/units/vindicator.jpg)<br>Chaos Vindicator | ![Chaos Land Raider](docs/units/land_raider.jpg)<br>Chaos Land Raider |
 
 ### Building pictures
 

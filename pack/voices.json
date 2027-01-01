@@ -19,7 +19,7 @@
    "plague_marines"
   ],
   "_asintjumppack": [
-   "raptor"
+   "plague_marines"
   ],
   "_bladeguard": [
    "daemons/plague_bearer"
@@ -62,7 +62,7 @@
    "lord_khorne"
   ],
   "_asint_jumppack": [
-   "raptor"
+   "plague_marines"
   ],
   "unit_dgu_mortarion": [
    "daemons/daemon_prince_greater"
