@@ -36,6 +36,6 @@
     { "for": ["land_raider", "predator", "vindicator"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.3, 0.7, -1.1]] },
     { "for": ["dreadnought*", "plague_hulk*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "at": [[0.2, 0.75, -0.3]] },
     { "for": ["bdg_dgu_hq*", "bdg_dgu_production*", "bdg_dgu_researchcenter*", "bdg_dgu_redeployment*", "bdg_dgu_listeningpost*", "bdg_dgu_power*", "bdg_dgu_turret*", "bdg_dgu_droppod*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] },
-    { "note": "Rotting Belfry: on two of its pillars; at the places of the other buildings the fire hung in the air between vat and bell", "for": ["bdg_dgu_belfry*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[3.6, 0.55, 3.2], [-3.1, 0.71, 2.2]] }
+    { "note": "Rotting Belfry: on two of its pillars; at the places of the other buildings the fire hung in the air between vat and bell", "for": ["bdg_dgu_belfry*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "form": "light=0", "size": 2, "at": [[3.7, 0.53, 2.5], [-2.6, 0.53, 2.2]] }
   ]
 }
