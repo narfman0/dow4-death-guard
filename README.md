@@ -34,8 +34,8 @@ get him.
 
 ### The Rotting Belfry and The Last Toll
 
-Not in 0.6.0; needs a shared plugin newer than that. The Last Toll is the Death Guard's avatar: a bloated giant under moss and fungus, a cracked bronze bell hung in his open belly and a second one on a chain in his fist,
-12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
+New in 0.8.0; needs the shared plugin 0.8.0. The Last Toll is the Death Guard's avatar: a bloated giant under moss and fungus, a cracked bronze bell hung in his open belly and a second one on a chain in his fist,
+12 m high, the biggest thing on the field. Green plague fog rolls around his feet and out of his belly at all times; it is a picture only and hurts nobody. No building sells him. You pay for him in squads:
 
 1. Own an **upgraded Daemon Pit** and build the **Rotting Belfry**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
 2. Select infantry and right-click on the belfry. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500.
@@ -72,7 +72,7 @@ Skin, shoulder pads and straps follow the army's colours in the Army Painter; th
 | Chaos Vindicator | `unit_spm_gladiator_valiant*` |
 | Chaos Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Chaos Rhino (carries two squads) | extra unit, on sale in the first vehicle building |
-| The Last Toll (not in 0.6.0) | extra unit, comes out of the Rotting Belfry |
+| The Last Toll (new in 0.8.0) | extra unit, comes out of the Rotting Belfry |
 | Mortarion | `unit_spm_primarch*` |
 | Lord of Contagion | `unit_spm_termcptuniq*` |
 | Malignant Plaguecaster | `unit_spm_chflibruniq*` |
@@ -118,7 +118,7 @@ effects and sounds are stock. **New** ones are in bold.
 | Chaos Predator, Chaos Vindicator | **Smoke Launchers**: 35 % less damage taken for 8 s |
 | Chaos Land Raider | Frag Launcher, Plasma Destroyer Overcharge |
 | Mortarion | Daemonic Roar (+75 % damage, 80 % less damage taken near him for 15 s), Daemonic Charge; **Death Lord's Endurance** (always on): Death Guard near him take 20 % less damage |
-| The Last Toll (not in 0.6.0) | **Creeping Rot** (always on); **Death Knell**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
+| The Last Toll (new in 0.8.0) | **Creeping Rot** (always on); **Death Knell**: enemies within 40 m are 30 % slower and deal 20 % less damage for 10 s |
 | Lord of Contagion | Call to Slaughter; equipment: Choking Miasma, Warp Withdrawal, Fire Overwatch |
 | Malignant Plaguecaster | Doombolt; equipment: Warp Lightning, Plague Wind, Warp Shield |
 | Herald of Nurgle | Nurgle's Blessing (always on); equipment: **Raise the Dead** (calls a squad of Poxwalkers), Dark Sermon, Litany of Endurance |
@@ -134,7 +134,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 | Chaos Temple | `bdg_spm_production1*` |
 | Machine Pit | `bdg_spm_production2*` |
 | Daemon Pit | `bdg_spm_production3*` |
-| Rotting Belfry (not in 0.6.0) | extra building, on the rules of `bdg_spm_production3_s1` |
+| Rotting Belfry (new in 0.8.0) | extra building, on the rules of `bdg_spm_production3_s1` |
 | Sacrificial Circle | `bdg_spm_researchcenter*` |
 | Warp Gate | `bdg_spm_redeployment*` |
 | Dreadclaw | `bdg_spm_droppod*` |
