@@ -7,7 +7,11 @@
     { "note": "and where the pipes run into their pools, the front two first", "for": ["bdg_dgu_belfry*"], "filled": 0.45, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=2.0 speed=0.8 life=1.5 rate=0.4 alpha=1.5", "at": [[5.3, 0.03, 2.2], [-5.3, 0.03, 2.2]] },
     { "note": "then the three behind", "for": ["bdg_dgu_belfry*"], "filled": 0.9, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=2.0 speed=0.8 life=1.5 rate=0.4 alpha=1.5", "at": [[5.3, 0.03, -3.3], [-5.3, 0.03, -3.3], [0.2, 0.03, -7.0]] }
   ],
-  "fall": { "note": "the blighted ground where he falls; the game's steam is pale grey", "colour": "#86e040 greys=1 light=3", "form": "rate=0.5 alpha=3" },
+  "marks": [
+    { "note": "Death Knell: the sign on him and on those he weakens, red in the game", "for": ["abi_dgu_death_knell"], "status": "Debuff", "by": "avatar", "colour": "#86e040 light=0.35" },
+    { "note": "Creeping Rot: the sign on those near him, red arrows in the game", "for": ["abi_dgu_creeping_rot"], "status": "IngrainedSuperiority", "radius": 30, "seconds": 7, "colour": "#86e040" }
+  ],
+  "fall": { "note": "the blighted ground where he falls: the fog he had about him", "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "rings": [1, 5, 9], "colour": "#86e040 greys=1 light=3.3", "form": "size=9 speed=2 life=3 rate=0.036 alpha=2.9 gather" },
   "shots": [
     { "note": "Blight Launchers", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_pistol_slugga", "flash": false, "hit": "weapon_rifle_lasgun", "colour": "#86ff30", "light": 0 },
     { "note": "Plague Spewers", "gun": "weapon_flamethrower_*", "colour": "#86ff30 whites=1", "light": 0 }
