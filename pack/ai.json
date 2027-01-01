@@ -5,9 +5,9 @@
     {"poxwalkers": 0.6, "plague": 1, "spewers": 0.6},
     {"plague": 1, "spewers": 0.7, "cleavers": 0.4, "melta": 0.5},
     {"plague": 0.24, "spewers": 0.24, "poxwalkers": 0.2, "cleavers": 0.32, "bearers": 1.28, "melta": 0.42, "blightlords": 2, "hulk": 0.48, "launchers": 0.2, "drones": 0.61},
-    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15},
-    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15}
+    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4},
+    {"poxwalkers": 0.15, "plague": 0.15, "cleavers": 0.15, "spewers": 0.15, "melta": 0.15, "launchers": 0.15, "drones": 0.15, "bearers": 0.15, "blightlords": 0.15, "hulk": 0.15, "dreadnought": 0.15, "predator": 0.15, "raider": 0.15, "rhino": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -53,7 +53,8 @@
     "hulk": {"tier": 1, "units": {"unit_spm_invictor_incendium_default": 1}},
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "predator": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
-    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+    "raider": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}},
+    "rhino": {"tier": 1, "units": {"unit_dgu_rhino": 1, "unit_spm_intercessor_boltrifle_default": [2, 2]}}
   },
   "wargear": {
     "blightlords": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
