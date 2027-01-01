@@ -2,7 +2,7 @@
   // What the pack's units show besides their models: pictures only, never the rules. Keys: dow4-factions docs/effects-plan.md
   "aura": [
     { "note": "The Last Toll: green plague fog, low around his feet, and it stays behind him when he walks", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=4.6 speed=1 life=2 rate=0.5 alpha=2.1 trail", "at": [[3.2, 0.02, 2.6], [-3.2, 0.02, 2.6], [3.8, 0.02, -1.6], [-3.8, 0.02, -1.6], [0, 0.02, -3.8]] },
-    { "note": "and some of it sinks out of his open belly", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=1.8 speed=-2.5 life=1.2 rate=1.2 alpha=3 trail", "at": [[0, 0.33, 3.9]] }
+    { "note": "and some of it sinks out of his open belly", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=1.8 speed=-2.5 life=1.2 rate=1.2 alpha=2.2 trail", "at": [[0, 0.28, 3.9]] }
   ],
   "fall": { "note": "the blighted ground where he falls; the game's steam is pale grey", "colour": "#86e040 greys=1 light=3", "form": "rate=0.5 alpha=3" }
 }
