@@ -40,6 +40,7 @@ New in 0.8.0; needs the shared plugin 0.8.0. The Last Toll is the Death Guard's 
 1. Own an **upgraded Daemon Pit** and build the **Rotting Belfry**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
 2. Select infantry and right-click on the belfry. The squads go in and are gone for good; each fills it by its price, less for men already lost. It is full at 1500.
    Commanders, Mortarion, vehicles and Blight Drones stay outside.
+   The slime in its vat rises with every squad, and one pipe after another begins to run.
 3. The bell tolls for 30 seconds, then he comes and the belfry is used up. If it is destroyed before that, everything you gave is lost.
 
 One belfry at a time, and none while he lives. He takes 40 population, and 150 requisition and 6 power a minute. His blows hit whole groups and hurt buildings even more; **Creeping Rot** (always on) and
@@ -49,8 +50,8 @@ belfry and use him on Hard and Very Hard.
 
 ![The Rotting Belfry and The Last Toll in a match](docs/last-toll.jpg)
 
-His body was generated with Tripo from our own description, then taken apart, rigged and animated by this project; the belfry and the sounds are this project's own.
-Skin, shoulder pads and straps follow the army's colours in the Army Painter; the belfry keeps its own.
+Both were generated with Tripo from our own descriptions, then taken apart, rigged and animated by this project; the sounds are this project's own.
+His skin, shoulder pads and straps and the belfry's bells, rim, collars and banners follow the army's colours in the Army Painter.
 
 ## Units
 
@@ -158,7 +159,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4DeathGuard/`, and `BepInEx/plugins/DoW4Factions/packs/dgu/` if it is there.
 
-The download brings the faction's models, unit pictures and voices. The Rotting Belfry is this project's own, The Last Toll's body was generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Rotting Belfry and The Last Toll's body were generated with Tripo from our own descriptions. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
