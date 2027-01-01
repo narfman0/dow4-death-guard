@@ -24,7 +24,7 @@
       },
       "quiet": true,
       "height": 12,
-      "moveSpeed": 3.10,
+      "moveSpeed": 3.48,
       "_note": "own model: dow4-factions art/leaders/bell_giant, packed by tools/avatar_art.py"
     },
     "belfry": {

@@ -34,7 +34,7 @@ get him.
 
 ### The Rotting Belfry and The Last Toll
 
-Not in 0.6.0; needs a shared plugin newer than that. The Last Toll is the Death Guard's avatar: a bloated, horned plague giant with a cracked bronze bell in one hand and a flail of skulls in the other,
+Not in 0.6.0; needs a shared plugin newer than that. The Last Toll is the Death Guard's avatar: a bloated giant under moss and fungus, a cracked bronze bell hung in his open belly and a second one on a chain in his fist,
 12 m high, the biggest thing on the field. No building sells him. You pay for him in squads:
 
 1. Own an **upgraded Daemon Pit** and build the **Rotting Belfry**: 800 requisition, 120 power, 60 seconds. Everybody sees it, from the first moment, and gets a message.
@@ -49,8 +49,8 @@ belfry and use him on Hard and Very Hard.
 
 ![The Rotting Belfry and The Last Toll in a match](docs/last-toll.jpg)
 
-His body is jimjimjimmyjim's sculpt for 3D printing ([Thingiverse 4440306](https://www.thingiverse.com/thing:4440306)), repaired, painted, rigged and animated by this project; the belfry
-and the sounds are this project's own. Flesh, shoulder plate and rusty iron follow the army's colours in the Army Painter; the belfry keeps its own.
+His body was generated with Tripo from our own description, then taken apart, rigged and animated by this project; the belfry and the sounds are this project's own.
+Skin, shoulder pads and straps follow the army's colours in the Army Painter; the belfry keeps its own.
 
 ## Units
 
@@ -158,7 +158,7 @@ there: of a faction that is there twice the newer one is used. Of zips up to 0.7
 
 **Uninstall:** delete `BepInEx/plugins/DoW4DeathGuard/`, and `BepInEx/plugins/DoW4Factions/packs/dgu/` if it is there.
 
-The download brings the faction's models, unit pictures and voices. The Rotting Belfry is this project's own, The Last Toll a sculpt for 3D printing. All others are converted from Ultimate Apocalypse, the mods it
+The download brings the faction's models, unit pictures and voices. The Rotting Belfry is this project's own, The Last Toll's body was generated with Tripo from our own description. All others are converted from Ultimate Apocalypse, the mods it
 carries and Dawn of War: Soulstorm, and are not ours: see
 [dow4-factions, Credits](https://github.com/narfman0/dow4-factions/blob/main/CREDITS.md).
 
