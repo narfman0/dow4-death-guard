@@ -34,7 +34,7 @@
    }
   },
   "belfry": {
-   "source": "own_rotting_belfry",
+   "source": "own_plague_cauldron",
    "donor": [
     "bdg_dgu_belfry"
    ],
@@ -48,8 +48,9 @@
      "full": "idle_toll",
      "fall": "die_1"
     },
-    "height": 15,
-    "yaw": 180
+    "height": 13,
+    "front": "camera-round",
+    "_cardClip": "idle_toll"
    }
   },
   "poxwalker": {

@@ -38,9 +38,10 @@
         "full": "idle_toll",
         "fall": "die_1"
       },
-      "height": 15,
-      "yaw": 180,
-      "_note": "own model: dow4-factions art/leaders/rotting_belfry, packed by tools/avatar_art.py"
+      "height": 13,
+      "front": "camera-round",
+      "_cardClip": "idle_toll",
+      "_note": "own model: dow4-factions art/leaders/plague_cauldron, packed by tools/avatar_art.py; 16.5 m wide, 17 m with the stairs"
     },
     "poxwalker": {
       "source": "poxwalker",

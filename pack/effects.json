@@ -2,7 +2,10 @@
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "aura": [
     { "note": "The Last Toll: green plague fog, low around his feet, and it stays behind him when he walks", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=4.6 speed=1 life=2 rate=0.5 alpha=2.1 trail", "at": [[3.2, 0.02, 2.6], [-3.2, 0.02, 2.6], [3.8, 0.02, -1.6], [-3.8, 0.02, -1.6], [0, 0.02, -3.8]] },
-    { "note": "and some of it sinks out of his open belly", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=1.8 speed=-2.5 life=1.2 rate=1.2 alpha=2.2 trail", "at": [[0, 0.28, 3.9]] }
+    { "note": "and some of it sinks out of his open belly", "for": ["avatar"], "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=1.8 speed=-2.5 life=1.2 rate=1.2 alpha=2.2 trail", "at": [[0, 0.28, 3.9]] },
+    { "note": "Rotting Belfry: vapour over the vat, from half full", "for": ["bdg_dgu_belfry*"], "filled": 0.5, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=2.6 speed=0.8 life=1.6 rate=0.4 alpha=1.3", "at": [[-0.2, 0.30, -0.9]] },
+    { "note": "and where the pipes run into their pools, the front two first", "for": ["bdg_dgu_belfry*"], "filled": 0.45, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=2.0 speed=0.8 life=1.5 rate=0.4 alpha=1.5", "at": [[5.3, 0.03, 2.2], [-5.3, 0.03, 2.2]] },
+    { "note": "then the three behind", "for": ["bdg_dgu_belfry*"], "filled": 0.9, "effect": "a5384b1db1366944a8d7e9c5304cfdc4", "colour": "#86e040 greys=1 light=3.3", "form": "size=2.0 speed=0.8 life=1.5 rate=0.4 alpha=1.5", "at": [[5.3, 0.03, -3.3], [-5.3, 0.03, -3.3], [0.2, 0.03, -7.0]] }
   ],
   "fall": { "note": "the blighted ground where he falls; the game's steam is pale grey", "colour": "#86e040 greys=1 light=3", "form": "rate=0.5 alpha=3" },
   "shots": [
