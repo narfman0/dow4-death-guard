@@ -65,6 +65,8 @@
   "Daemon Engine": "İblis Makinesi",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Düşmanları çürütür</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>\n• <indent=3%>İrinli Yürüyen çağırır</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>",
   "Frag Launcher": "Parça Tesirli Bomba Atar",
   "Blightlord Muster": "Küf Lordu İçtiması",
   "Plasma Cannon: Overcharge": "Plazma Topu: Aşırı Yükleme",
@@ -618,10 +620,6 @@
    "514e844b",
    "Veba Dretnotu"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Veba Dretnotu"
@@ -705,10 +703,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Piyade Avcısı"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

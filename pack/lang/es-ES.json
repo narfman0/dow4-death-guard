@@ -65,6 +65,8 @@
   "Daemon Engine": "Ingenio demoníaco",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Pudre a los enemigos</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Eficaz de cerca</indent>\n• <indent=3%>Potencia a los aliados</indent>\n• <indent=3%>Llama a Caminantes</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>",
   "Frag Launcher": "Lanzador de fragmentación",
   "Blightlord Muster": "Movilización de Señores de la Plaga",
   "Plasma Cannon: Overcharge": "Cañón de plasma: Sobrecarga",
@@ -618,10 +620,6 @@
    "514e844b",
    "Dreadnought de Plaga"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sobrecarga su arma</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Dreadnought de Plaga"
@@ -713,10 +711,6 @@
   "unit_spm_invictor_incendium_default_name": [
    "7e9fc1ce",
    "Mole de Plaga"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

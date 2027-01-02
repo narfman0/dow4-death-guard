@@ -65,6 +65,8 @@
   "Daemon Engine": "데몬 엔진",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>주변의 적을 썩게 함</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>\n• <indent=3%>폭스워커를 부를 수 있음</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>높은 기동성</indent>",
   "Frag Launcher": "파편 발사기",
   "Blightlord Muster": "블라이트로드 소집",
   "Plasma Cannon: Overcharge": "플라스마 캐논: 과충전",
@@ -601,10 +603,6 @@
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "514e844b",
    "플레이그 드레드노트"
-  ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",

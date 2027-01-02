@@ -65,6 +65,8 @@
   "Daemon Engine": "ディーモンエンジン",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>周囲の敵を腐らせる</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>\n• <indent=3%>ポックスウォーカー召喚</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>機動力が高い</indent>",
   "Frag Launcher": "フラグランチャー",
   "Blightlord Muster": "ブライトロード召集",
   "Plasma Cannon: Overcharge": "プラズマキャノン：オーバーチャージ",
@@ -609,10 +611,6 @@
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "514e844b",
    "プレーグ・ドレッドノート"
-  ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",

@@ -65,6 +65,8 @@
   "Daemon Engine": "Machina Demonów",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Rozkłada wrogów</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Dobre w zwarciu</indent>\n• <indent=3%>Wzmacnia swoich</indent>\n• <indent=3%>Przywołuje Zarażeńców</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>",
   "Frag Launcher": "Wyrzutnia Odłamkowa",
   "Blightlord Muster": "Zaciąg Terminatorów Zarazy",
   "Plasma Cannon: Overcharge": "Działo Plazmowe: Przeciążenie",
@@ -622,10 +624,6 @@
    "838bc293",
    "Maszyna Krocząca"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Może przeciążyć broń</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Drednot Plagi"
@@ -717,10 +715,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Kroczący na piechotę"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

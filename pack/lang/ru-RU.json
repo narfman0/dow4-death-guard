@@ -65,6 +65,8 @@
   "Daemon Engine": "Демон-машина",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Гноит врагов рядом.</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>\n• <indent=3%>Зовет чумных ходоков.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Перегрузка оружия.</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Высокая мобильность.</indent>",
   "Frag Launcher": "Осколочный гранатомет",
   "Blightlord Muster": "Сбор Владык Порчи",
   "Plasma Cannon: Overcharge": "Плазменная пушка: Перегрузка",
@@ -622,10 +624,6 @@
    "838bc293",
    "Боевой шагоход"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Перегрузка оружия.</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Чумной дредноут"
@@ -725,10 +723,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Против пехоты"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

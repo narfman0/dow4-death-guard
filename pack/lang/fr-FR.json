@@ -65,6 +65,8 @@
   "Daemon Engine": "Machine-démon",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Pourrit l'ennemi proche</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Appelle des Poxwalkers</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>",
   "Frag Launcher": "Lanceur frag",
   "Blightlord Muster": "Mobilisation de Blightlords",
   "Plasma Cannon: Overcharge": "Canon à plasma : Surcharge",
@@ -618,10 +620,6 @@
    "514e844b",
    "Dreadnought de la Peste"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Dreadnought de la Peste"
@@ -709,10 +707,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Anti-infanterie"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

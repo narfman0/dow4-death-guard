@@ -65,6 +65,8 @@
   "Daemon Engine": "Dämonenmaschine",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>\n• <indent=3%>Lässt Feinde verfaulen</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Stärkt Verbündete</indent>\n• <indent=3%>Ruft Seuchenwandler</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Überlädt die Waffe</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Gut gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Hohe Mobilität</indent>",
   "Frag Launcher": "Fragmentwerfer",
   "Blightlord Muster": "Pestgarde-Aufgebot",
   "Plasma Cannon: Overcharge": "Plasmakanone: Überladen",
@@ -618,10 +620,6 @@
    "514e844b",
    "Seuchen-Dreadnought"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Auf jede Distanz gut</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Überlädt die Waffe</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Seuchen-Dreadnought"
@@ -701,10 +699,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Anti-Truppen-Läufer"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Gut gegen Panzerung</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Hohe Mobilität</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

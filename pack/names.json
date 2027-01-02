@@ -85,7 +85,9 @@
   "unit_dgu_outrider_standard_default_role": "Daemon Engine",
   "unit_dgu_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>",
   "unit_dgu_herald_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>",
-  "unit_dgu_chaplainuniq_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>"
+  "unit_dgu_chaplainuniq_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>",
+  "unit_dgu_dreadnoughtrdm_plasmainci_description": "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>",
+  "unit_dgu_invictor_twinautocannon_description": "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>"
  },
  "prefixes": {
   "unit_dgu_infiltrat": "Poxwalkers",

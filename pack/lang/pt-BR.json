@@ -65,6 +65,8 @@
   "Daemon Engine": "Máquina Demônio",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>\n• <indent=3%>Apodrece inimigos</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Fortalece aliados</indent>\n• <indent=3%>Convoca Andarilhos</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Sobrecarrega a arma</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Alta mobilidade</indent>",
   "Frag Launcher": "Lançador Frag",
   "Blightlord Muster": "Convocação dos Lordes da Pestilência",
   "Plasma Cannon: Overcharge": "Canhão de Plasma: Sobrecarga",
@@ -622,10 +624,6 @@
    "838bc293",
    "Andador Polivalente"
   ],
-  "unit_spm_dreadnoughtrdm_plasmainci_description": [
-   "622f3fb5",
-   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Sobrecarrega a arma</indent>"
-  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "514e844b",
    "Sepulcouraçado da Praga"
@@ -725,10 +723,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Anti-infantaria"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Alta mobilidade</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "7e9fc1ce",

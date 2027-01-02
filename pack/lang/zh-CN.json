@@ -65,6 +65,8 @@
   "Daemon Engine": "恶魔引擎",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Rots enemies nearby</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>\n• <indent=3%>可腐化附近的敌人</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Empowers allied units</indent>\n• <indent=3%>Can call Poxwalkers</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>增强友方单位</indent>\n• <indent=3%>可召唤瘟疫行尸</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Can supercharge gun</indent>": "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对载具效果佳</indent>\n• <indent=3%>可超载武器</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n• <indent=3%>机动性高</indent>",
   "Frag Launcher": "爆裂榴弹发射器",
   "Blightlord Muster": "枯萎领主集结",
   "Plasma Cannon: Overcharge": "等离子炮：过充",
